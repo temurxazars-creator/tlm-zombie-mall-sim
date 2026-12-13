@@ -1,9 +1,1 @@
-{
-  "tag": "test_h10_C_fast_s0-1",
-  "act": 2,
-  "hordes": [10],
-  "worlds": ["C"],
-  "zombies": ["fast"],
-  "seeds": "0-1",
-  "chunks": {}
-}
+{"tag": "act2_final_v6_s0-29", "act": 2, "hordes": [10, 30, 100, 300, 1000], "worlds": ["A", "B", "C"], "zombies": ["slow", "fast"], "seeds": "0-29", "chunks": {"300": 2, "1000": 3}}
