@@ -1,0 +1,17 @@
+cpu: AMD EPYC 9V45 96-Core Processor  nproc: 4
+[1/15]  300 B fast s18 surv= 371 esc= 371 hid=   0 bites=  89 inj=  0 bes=   0 rho=6.8 t=4457s wall=27.2s
+[2/15]  300 B fast s17 surv= 352 esc= 352 hid=   0 bites= 108 inj=  0 bes=   0 rho=6.7 t=4836s wall=28.6s
+[3/15]  300 B fast s19 surv= 403 esc= 403 hid=   0 bites=  57 inj=  0 bes=   0 rho=6.8 t=3235s wall=15.2s
+[4/15]  300 B fast s15 surv= 382 esc= 382 hid=   0 bites=  78 inj=  0 bes=   0 rho=7.4 t=7206s wall=46.3s
+[5/15]  300 B fast s16 surv= 339 esc= 339 hid=   0 bites= 121 inj=  0 bes=   0 rho=6.6 t=10414s wall=46.9s
+[6/15]  300 B fast s20 surv= 349 esc= 349 hid=   0 bites= 111 inj=  0 bes=   0 rho=6.6 t=4618s wall=22.1s
+[7/15]  300 B fast s21 surv= 362 esc= 362 hid=   0 bites=  98 inj=  0 bes=   0 rho=7.4 t=6039s wall=26.3s
+[8/15]  300 B fast s22 surv= 385 esc= 385 hid=   0 bites=  75 inj=  1 bes=   0 rho=6.4 t=6788s wall=26.7s
+[9/15]  300 B fast s24 surv= 348 esc= 348 hid=   0 bites= 112 inj=  0 bes=   0 rho=6.9 t=6322s wall=30.6s
+[10/15]  300 B fast s23 surv= 418 esc= 418 hid=   0 bites=  42 inj=  6 bes=   0 rho=8.6 t=10041s wall=49.1s
+[11/15]  300 B fast s26 surv= 416 esc= 416 hid=   0 bites=  44 inj=  0 bes=   0 rho=6.3 t=6835s wall=28.5s
+[12/15]  300 B fast s28 surv= 395 esc= 395 hid=   0 bites=  65 inj=  0 bes=   0 rho=6.8 t=4591s wall=18.0s
+[13/15]  300 B fast s27 surv= 423 esc= 423 hid=   0 bites=  37 inj=  0 bes=   0 rho=7.0 t=6726s wall=33.5s
+[14/15]  300 B fast s25 surv= 356 esc= 356 hid=   0 bites= 104 inj=  0 bes=   0 rho=7.6 t=8957s wall=50.1s
+[15/15]  300 B fast s29 surv= 358 esc= 358 hid=   0 bites= 102 inj=  0 bes=   0 rho=6.6 t=8689s wall=30.9s
+saved ../out/h300_B_fast_s15-29.json jobs 15 total 134 s

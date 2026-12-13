@@ -1,0 +1,17 @@
+cpu: AMD EPYC 7763 64-Core Processor  nproc: 4
+[1/15]  300 A fast s16 surv= 390 esc=  45 hid= 345 bites=  70 inj=  0 bes= 229 rho=6.1 t=10800s wall=94.6s
+[2/15]  300 A fast s17 surv= 401 esc=  31 hid= 370 bites=  59 inj=  0 bes= 191 rho=6.3 t=10800s wall=115.3s
+[3/15]  300 A fast s15 surv= 425 esc=  41 hid= 384 bites=  35 inj=  0 bes= 346 rho=6.3 t=10800s wall=115.9s
+[4/15]  300 A fast s18 surv= 416 esc=  40 hid= 376 bites=  44 inj=  2 bes= 349 rho=7.8 t=10800s wall=189.0s
+[5/15]  300 A fast s19 surv= 426 esc=  42 hid= 384 bites=  34 inj=  0 bes= 384 rho=6.2 t=10800s wall=142.1s
+[6/15]  300 A fast s20 surv= 431 esc=  31 hid= 400 bites=  29 inj=  0 bes= 400 rho=6.7 t=10800s wall=128.9s
+[7/15]  300 A fast s21 surv= 418 esc=  33 hid= 385 bites=  42 inj=  0 bes= 385 rho=7.3 t=10800s wall=189.9s
+[8/15]  300 A fast s24 surv= 365 esc=  43 hid= 322 bites=  95 inj=  0 bes= 113 rho=6.4 t=10800s wall=65.1s
+[9/15]  300 A fast s22 surv= 407 esc=  54 hid= 353 bites=  53 inj=  0 bes= 327 rho=6.7 t=10800s wall=121.5s
+[10/15]  300 A fast s26 surv= 411 esc=  60 hid= 351 bites=  49 inj=  0 bes= 351 rho=6.4 t=10800s wall=87.4s
+[11/15]  300 A fast s23 surv= 414 esc=  22 hid= 392 bites=  46 inj=  0 bes= 354 rho=7.4 t=10800s wall=171.9s
+[12/15]  300 A fast s25 surv= 414 esc=  35 hid= 379 bites=  46 inj=  0 bes= 372 rho=6.6 t=10800s wall=133.9s
+[13/15]  300 A fast s27 surv= 403 esc=  17 hid= 386 bites=  57 inj=  0 bes= 385 rho=6.6 t=10800s wall=162.0s
+[14/15]  300 A fast s28 surv= 400 esc=  18 hid= 382 bites=  60 inj=  0 bes= 382 rho=6.5 t=10800s wall=105.1s
+[15/15]  300 A fast s29 surv= 413 esc=  71 hid= 342 bites=  47 inj=  0 bes= 342 rho=6.6 t=10800s wall=103.9s
+saved ../out/h300_A_fast_s15-29.json jobs 15 total 514 s

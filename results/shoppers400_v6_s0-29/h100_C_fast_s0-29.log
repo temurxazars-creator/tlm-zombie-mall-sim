@@ -1,0 +1,32 @@
+cpu: AMD EPYC 9V74 80-Core Processor  nproc: 4
+[1/30]  100 C fast s3  surv= 402 esc= 161 hid= 241 bites=  58 inj=  0 bes=  41 rho=5.8 t=10800s wall=39.7s
+[2/30]  100 C fast s0  surv= 389 esc= 156 hid= 232 bites=  71 inj=  0 bes= 146 rho=5.9 t=10800s wall=46.5s
+[3/30]  100 C fast s1  surv= 433 esc= 191 hid= 242 bites=  27 inj=  0 bes= 114 rho=6.0 t=10800s wall=48.7s
+[4/30]  100 C fast s2  surv= 431 esc= 182 hid= 249 bites=  29 inj=  0 bes= 216 rho=6.3 t=10800s wall=57.1s
+[5/30]  100 C fast s4  surv= 386 esc= 124 hid= 262 bites=  74 inj=  0 bes= 114 rho=5.7 t=10800s wall=35.9s
+[6/30]  100 C fast s5  surv= 405 esc= 139 hid= 266 bites=  55 inj=  0 bes= 231 rho=5.8 t=10800s wall=38.8s
+[7/30]  100 C fast s6  surv= 446 esc= 181 hid= 265 bites=  14 inj=  0 bes= 213 rho=6.1 t=10800s wall=45.1s
+[8/30]  100 C fast s7  surv= 339 esc=  80 hid= 259 bites= 121 inj=  0 bes= 224 rho=5.9 t=10800s wall=46.3s
+[9/30]  100 C fast s8  surv= 416 esc= 175 hid= 241 bites=  44 inj=  0 bes= 161 rho=5.9 t=10800s wall=35.2s
+[10/30]  100 C fast s9  surv= 433 esc= 184 hid= 249 bites=  27 inj=  0 bes= 122 rho=5.6 t=10800s wall=34.7s
+[11/30]  100 C fast s10 surv= 412 esc= 200 hid= 212 bites=  48 inj=  0 bes=  79 rho=5.8 t=10800s wall=31.8s
+[12/30]  100 C fast s12 surv= 414 esc= 211 hid= 202 bites=  46 inj=  0 bes=  48 rho=5.7 t=10800s wall=25.3s
+[13/30]  100 C fast s11 surv= 403 esc= 171 hid= 232 bites=  57 inj=  0 bes= 215 rho=6.0 t=10800s wall=39.7s
+[14/30]  100 C fast s13 surv= 429 esc= 198 hid= 230 bites=  31 inj=  0 bes= 178 rho=6.0 t=10800s wall=33.7s
+[15/30]  100 C fast s14 surv= 367 esc= 138 hid= 229 bites=  93 inj=  0 bes= 195 rho=5.5 t=10800s wall=34.6s
+[16/30]  100 C fast s15 surv= 432 esc= 183 hid= 249 bites=  28 inj=  0 bes= 213 rho=6.0 t=10800s wall=35.5s
+[17/30]  100 C fast s16 surv= 407 esc= 183 hid= 224 bites=  53 inj=  0 bes= 185 rho=6.6 t=10800s wall=35.2s
+[18/30]  100 C fast s18 surv= 392 esc= 132 hid= 260 bites=  68 inj=  0 bes= 146 rho=5.8 t=10800s wall=31.5s
+[19/30]  100 C fast s17 surv= 431 esc= 184 hid= 247 bites=  29 inj=  0 bes= 120 rho=6.2 t=10800s wall=41.6s
+[20/30]  100 C fast s20 surv= 392 esc= 175 hid= 217 bites=  68 inj=  0 bes= 137 rho=5.7 t=10800s wall=31.4s
+[21/30]  100 C fast s19 surv= 413 esc= 168 hid= 245 bites=  47 inj=  0 bes= 243 rho=6.3 t=10800s wall=38.9s
+[22/30]  100 C fast s22 surv= 408 esc= 163 hid= 245 bites=  52 inj=  0 bes= 221 rho=6.2 t=10800s wall=35.4s
+[23/30]  100 C fast s21 surv= 426 esc= 184 hid= 242 bites=  34 inj=  0 bes= 227 rho=6.1 t=10800s wall=45.9s
+[24/30]  100 C fast s23 surv= 391 esc= 157 hid= 233 bites=  69 inj=  0 bes= 109 rho=6.1 t=10800s wall=37.5s
+[25/30]  100 C fast s24 surv= 415 esc= 160 hid= 255 bites=  45 inj=  0 bes= 255 rho=6.2 t=10800s wall=53.4s
+[26/30]  100 C fast s26 surv= 417 esc= 184 hid= 233 bites=  43 inj=  0 bes= 219 rho=6.0 t=10800s wall=33.2s
+[27/30]  100 C fast s25 surv= 403 esc= 147 hid= 256 bites=  57 inj=  0 bes= 247 rho=6.0 t=10800s wall=43.2s
+[28/30]  100 C fast s27 surv= 435 esc= 174 hid= 261 bites=  25 inj=  0 bes= 151 rho=5.7 t=10800s wall=33.9s
+[29/30]  100 C fast s28 surv= 416 esc= 173 hid= 243 bites=  44 inj=  0 bes= 117 rho=5.9 t=10800s wall=26.3s
+[30/30]  100 C fast s29 surv= 421 esc= 185 hid= 235 bites=  39 inj=  0 bes= 189 rho=6.2 t=10800s wall=32.1s
+saved ../out/h100_C_fast_s0-29.json jobs 30 total 304 s
