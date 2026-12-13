@@ -1,0 +1,12 @@
+cpu: AMD EPYC 9V45 96-Core Processor  nproc: 4
+[1/10] 1000 A slow s3  surv= 799 esc=  16 hid= 782 bites=  61 inj=  0 bes= 763 rho=5.9 t=10800s wall=367.1s
+[2/10] 1000 A slow s2  surv= 796 esc=  24 hid= 772 bites=  64 inj=  0 bes= 647 rho=5.5 t=10800s wall=389.5s
+[3/10] 1000 A slow s0  surv= 772 esc=  26 hid= 746 bites=  88 inj=  0 bes= 426 rho=5.5 t=10800s wall=403.0s
+[4/10] 1000 A slow s1  surv= 812 esc=   7 hid= 805 bites=  48 inj=  0 bes= 691 rho=5.4 t=10800s wall=415.4s
+[5/10] 1000 A slow s4  surv= 785 esc=  15 hid= 766 bites=  75 inj=  0 bes= 612 rho=5.9 t=10800s wall=446.6s
+[6/10] 1000 A slow s7  surv= 823 esc=  12 hid= 807 bites=  37 inj=  0 bes= 551 rho=5.5 t=10800s wall=400.2s
+[7/10] 1000 A slow s6  surv= 822 esc=  16 hid= 806 bites=  38 inj=  0 bes= 719 rho=5.5 t=10800s wall=427.1s
+[8/10] 1000 A slow s5  surv= 836 esc=  10 hid= 825 bites=  24 inj=  0 bes= 825 rho=5.6 t=10800s wall=488.1s
+[9/10] 1000 A slow s8  surv= 806 esc=  10 hid= 795 bites=  54 inj=  0 bes= 671 rho=5.4 t=10800s wall=342.8s
+[10/10] 1000 A slow s9  surv= 810 esc=  17 hid= 792 bites=  50 inj=  0 bes= 638 rho=5.6 t=10800s wall=356.4s
+saved ../out/h1000_A_slow_s0-9.json jobs 10 total 1173 s

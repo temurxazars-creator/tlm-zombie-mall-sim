@@ -1,0 +1,12 @@
+cpu: AMD EPYC 9V74 80-Core Processor  nproc: 4
+[1/10] 1000 A fast s3  surv= 779 esc=  50 hid= 729 bites=  81 inj=  0 bes= 703 rho=7.4 t=10800s wall=266.5s
+[2/10] 1000 A fast s0  surv= 763 esc=  26 hid= 737 bites=  97 inj=  4 bes= 736 rho=9.2 t=10800s wall=454.6s
+[3/10] 1000 A fast s1  surv= 776 esc=  60 hid= 716 bites=  84 inj=  4 bes= 716 rho=9.9 t=10800s wall=456.9s
+[4/10] 1000 A fast s2  surv= 759 esc=  10 hid= 749 bites= 101 inj=  2 bes= 692 rho=8.2 t=10800s wall=497.0s
+[5/10] 1000 A fast s4  surv= 742 esc=  25 hid= 717 bites= 118 inj=  0 bes= 717 rho=8.0 t=10800s wall=381.6s
+[6/10] 1000 A fast s7  surv= 796 esc=  48 hid= 748 bites=  64 inj=  3 bes= 655 rho=8.8 t=10800s wall=381.4s
+[7/10] 1000 A fast s8  surv= 762 esc=  30 hid= 732 bites=  98 inj=  0 bes= 732 rho=8.4 t=10800s wall=326.5s
+[8/10] 1000 A fast s6  surv= 786 esc=  13 hid= 773 bites=  74 inj=  5 bes= 773 rho=8.9 t=10800s wall=586.0s
+[9/10] 1000 A fast s5  surv= 784 esc= 101 hid= 683 bites=  76 inj=  8 bes= 475 rho=11.5 t=10800s wall=658.7s
+[10/10] 1000 A fast s9  surv= 780 esc=  27 hid= 753 bites=  80 inj=  1 bes= 735 rho=9.9 t=10800s wall=379.8s
+saved ../out/h1000_A_fast_s0-9.json jobs 10 total 1259 s
