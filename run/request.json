@@ -1,1 +1,1 @@
-{"tag": "dilution_B400_v6_s0-29", "act": 2, "hordes": [300, 1000], "worlds": ["B"], "zombies": ["slow", "fast"], "seeds": "0-29", "chunks": {"300": 2, "1000": 3}, "set": "N_SHOPPERS=400"}
+{"tag": "act2_bend_v6_h150-200_s0-29", "act": 2, "hordes": [150, 200], "worlds": ["A", "B", "C"], "zombies": ["fast"], "seeds": "0-29", "chunks": {"150": 2, "200": 2}}
