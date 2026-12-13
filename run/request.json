@@ -1,1 +1,1 @@
-{"tag": "anchors_open_C_v6_s0-29", "act": 2, "hordes": [300, 1000], "worlds": ["C"], "zombies": ["slow", "fast"], "seeds": "0-29", "chunks": {"300": 2, "1000": 3}, "set": "ANCHOR_LOCKDOWN=False"}
+{"tag": "shoppers400_v6_s0-29", "act": 2, "hordes": [100, 300], "worlds": ["A", "B", "C"], "zombies": ["slow", "fast"], "seeds": "0-29", "chunks": {"300": 2}, "set": "N_SHOPPERS=400"}
