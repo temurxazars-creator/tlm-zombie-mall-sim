@@ -1,0 +1,17 @@
+cpu: AMD EPYC 9V45 96-Core Processor  nproc: 4
+[1/15]  300 A fast s1  surv= 793 esc=  41 hid= 752 bites=  67 inj=  0 bes= 519 rho=6.6 t=10800s wall=147.8s
+[2/15]  300 A fast s0  surv= 748 esc=  32 hid= 716 bites= 112 inj=  0 bes= 716 rho=6.7 t=10800s wall=152.3s
+[3/15]  300 A fast s2  surv= 785 esc=  63 hid= 722 bites=  75 inj=  0 bes= 658 rho=6.2 t=10800s wall=154.1s
+[4/15]  300 A fast s3  surv= 776 esc=  31 hid= 745 bites=  84 inj=  0 bes= 745 rho=7.0 t=10800s wall=173.9s
+[5/15]  300 A fast s5  surv= 772 esc=  61 hid= 711 bites=  88 inj=  0 bes= 667 rho=6.3 t=10800s wall=120.3s
+[6/15]  300 A fast s6  surv= 761 esc=  27 hid= 734 bites=  99 inj=  0 bes= 690 rho=6.5 t=10800s wall=135.5s
+[7/15]  300 A fast s4  surv= 771 esc=  58 hid= 713 bites=  89 inj=  0 bes= 712 rho=6.7 t=10800s wall=147.1s
+[8/15]  300 A fast s7  surv= 789 esc=  21 hid= 768 bites=  71 inj=  0 bes= 768 rho=6.8 t=10800s wall=151.7s
+[9/15]  300 A fast s10 surv= 809 esc=  57 hid= 752 bites=  51 inj=  0 bes= 646 rho=6.8 t=10800s wall=127.1s
+[10/15]  300 A fast s8  surv= 757 esc=  45 hid= 712 bites= 103 inj=  0 bes= 568 rho=7.2 t=10800s wall=152.8s
+[11/15]  300 A fast s9  surv= 770 esc=  36 hid= 734 bites=  90 inj=  0 bes= 718 rho=6.5 t=10800s wall=149.9s
+[12/15]  300 A fast s11 surv= 796 esc=  23 hid= 773 bites=  64 inj=  0 bes= 773 rho=6.3 t=10800s wall=171.4s
+[13/15]  300 A fast s12 surv= 763 esc=  53 hid= 710 bites=  97 inj=  0 bes= 597 rho=6.4 t=10800s wall=117.3s
+[14/15]  300 A fast s13 surv= 760 esc=  38 hid= 722 bites= 100 inj=  0 bes= 663 rho=6.6 t=10800s wall=122.4s
+[15/15]  300 A fast s14 surv= 796 esc=  49 hid= 747 bites=  64 inj=  0 bes= 747 rho=6.6 t=10800s wall=117.9s
+saved ../out/h300_A_fast_s0-14.json jobs 15 total 558 s

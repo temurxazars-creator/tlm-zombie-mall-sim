@@ -1,0 +1,12 @@
+cpu: AMD EPYC 9V45 96-Core Processor  nproc: 4
+[1/10] 1000 C fast s0  surv= 535 esc=  94 hid= 441 bites= 325 inj=  2 bes= 441 rho=8.2 t=10800s wall=214.4s
+[2/10] 1000 C fast s1  surv= 563 esc=  66 hid= 497 bites= 297 inj= 29 bes= 497 rho=8.1 t=10800s wall=260.9s
+[3/10] 1000 C fast s2  surv= 549 esc=  58 hid= 491 bites= 311 inj= 32 bes= 469 rho=9.4 t=10800s wall=281.1s
+[4/10] 1000 C fast s3  surv= 512 esc=  65 hid= 447 bites= 348 inj=  2 bes= 447 rho=8.9 t=10800s wall=287.4s
+[5/10] 1000 C fast s5  surv= 606 esc= 118 hid= 487 bites= 254 inj= 47 bes= 332 rho=7.5 t=10800s wall=190.6s
+[6/10] 1000 C fast s7  surv= 594 esc= 102 hid= 492 bites= 266 inj=  0 bes= 492 rho=8.6 t=10800s wall=165.1s
+[7/10] 1000 C fast s4  surv= 653 esc= 154 hid= 499 bites= 207 inj=  7 bes= 460 rho=11.1 t=10800s wall=302.7s
+[8/10] 1000 C fast s6  surv= 584 esc=  92 hid= 492 bites= 276 inj=  1 bes= 492 rho=8.1 t=10800s wall=248.8s
+[9/10] 1000 C fast s8  surv= 606 esc= 132 hid= 474 bites= 254 inj= 65 bes= 474 rho=9.4 t=10800s wall=133.0s
+[10/10] 1000 C fast s9  surv= 550 esc=  71 hid= 479 bites= 310 inj= 97 bes= 479 rho=11.1 t=10800s wall=214.5s
+saved ../out/h1000_C_fast_s0-9.json jobs 10 total 668 s

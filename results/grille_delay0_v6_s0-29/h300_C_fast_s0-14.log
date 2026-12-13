@@ -1,0 +1,17 @@
+cpu: INTEL(R) XEON(R) PLATINUM 8573C  nproc: 4
+[1/15]  300 C fast s0  surv= 647 esc= 176 hid= 470 bites= 213 inj=  0 bes= 366 rho=6.3 t=10800s wall=171.6s
+[2/15]  300 C fast s3  surv= 652 esc= 148 hid= 504 bites= 208 inj=  0 bes= 503 rho=6.2 t=10800s wall=174.8s
+[3/15]  300 C fast s1  surv= 609 esc= 148 hid= 461 bites= 251 inj= 30 bes= 393 rho=7.2 t=10800s wall=214.2s
+[4/15]  300 C fast s2  surv= 582 esc=  82 hid= 500 bites= 278 inj=113 bes= 500 rho=9.5 t=10800s wall=330.0s
+[5/15]  300 C fast s4  surv= 620 esc= 141 hid= 478 bites= 240 inj= 11 bes= 478 rho=6.9 t=10800s wall=194.9s
+[6/15]  300 C fast s5  surv= 637 esc= 112 hid= 524 bites= 223 inj= 63 bes= 524 rho=8.3 t=10800s wall=234.9s
+[7/15]  300 C fast s6  surv= 597 esc=  79 hid= 518 bites= 263 inj=  0 bes= 518 rho=6.4 t=10800s wall=214.2s
+[8/15]  300 C fast s7  surv= 611 esc= 114 hid= 497 bites= 249 inj=  5 bes= 464 rho=7.3 t=10800s wall=198.6s
+[9/15]  300 C fast s8  surv= 559 esc=  59 hid= 498 bites= 301 inj=  0 bes= 498 rho=6.4 t=10800s wall=194.2s
+[10/15]  300 C fast s9  surv= 633 esc= 170 hid= 463 bites= 227 inj= 15 bes= 420 rho=7.1 t=10800s wall=211.9s
+[11/15]  300 C fast s10 surv= 610 esc= 165 hid= 445 bites= 250 inj=111 bes= 313 rho=9.6 t=10800s wall=251.0s
+[12/15]  300 C fast s11 surv= 650 esc= 140 hid= 510 bites= 210 inj= 35 bes= 471 rho=8.2 t=10800s wall=237.7s
+[13/15]  300 C fast s13 surv= 701 esc= 249 hid= 452 bites= 159 inj=  0 bes= 452 rho=6.4 t=10800s wall=154.2s
+[14/15]  300 C fast s12 surv= 730 esc= 243 hid= 487 bites= 130 inj= 34 bes= 486 rho=7.7 t=10800s wall=215.8s
+[15/15]  300 C fast s14 surv= 706 esc= 216 hid= 490 bites= 154 inj=  0 bes= 457 rho=7.4 t=10800s wall=165.9s
+saved ../out/h300_C_fast_s0-14.json jobs 15 total 846 s

@@ -1,0 +1,12 @@
+cpu: Intel(R) Xeon(R) 6975P-C  nproc: 4
+[1/10] 1000 A fast s12 surv= 784 esc=  31 hid= 753 bites=  76 inj=  0 bes= 753 rho=7.2 t=10800s wall=210.9s
+[2/10] 1000 A fast s13 surv= 767 esc=  95 hid= 672 bites=  93 inj=  0 bes= 545 rho=8.6 t=10800s wall=281.4s
+[3/10] 1000 A fast s10 surv= 778 esc=  17 hid= 761 bites=  82 inj=  1 bes= 632 rho=8.6 t=10800s wall=356.2s
+[4/10] 1000 A fast s11 surv= 792 esc=  60 hid= 732 bites=  68 inj=  6 bes= 648 rho=9.8 t=10800s wall=382.8s
+[5/10] 1000 A fast s14 surv= 794 esc=  64 hid= 730 bites=  66 inj=  1 bes= 729 rho=8.8 t=10800s wall=379.2s
+[6/10] 1000 A fast s15 surv= 795 esc=  54 hid= 741 bites=  65 inj=  2 bes= 741 rho=8.2 t=10800s wall=324.7s
+[7/10] 1000 A fast s16 surv= 764 esc=  27 hid= 737 bites=  96 inj=  0 bes= 737 rho=8.6 t=10800s wall=321.3s
+[8/10] 1000 A fast s18 surv= 778 esc=  19 hid= 759 bites=  82 inj=  0 bes= 759 rho=8.6 t=10800s wall=267.5s
+[9/10] 1000 A fast s17 surv= 756 esc=  19 hid= 737 bites= 104 inj=  3 bes= 736 rho=8.9 t=10800s wall=519.6s
+[10/10] 1000 A fast s19 surv= 740 esc=  88 hid= 652 bites= 120 inj=  0 bes= 593 rho=9.0 t=10800s wall=353.4s
+saved ../out/h1000_A_fast_s10-19.json jobs 10 total 960 s

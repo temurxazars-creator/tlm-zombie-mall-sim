@@ -1,0 +1,12 @@
+cpu: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz  nproc: 4
+[1/10] 1000 C slow s23 surv= 590 esc=  41 hid= 548 bites= 270 inj=  0 bes= 548 rho=5.7 t=10800s wall=729.4s
+[2/10] 1000 C slow s21 surv= 584 esc=  71 hid= 510 bites= 276 inj=  2 bes= 305 rho=6.3 t=10800s wall=827.7s
+[3/10] 1000 C slow s22 surv= 559 esc=  64 hid= 492 bites= 301 inj= 61 bes= 362 rho=7.7 t=10800s wall=843.6s
+[4/10] 1000 C slow s20 surv= 545 esc=  60 hid= 485 bites= 315 inj=  3 bes= 449 rho=6.2 t=10800s wall=864.0s
+[5/10] 1000 C slow s27 surv= 568 esc=  72 hid= 494 bites= 280 inj=164 bes= 218 rho=8.1 t=10800s wall=684.6s
+[6/10] 1000 C slow s24 surv= 561 esc=  55 hid= 506 bites= 299 inj=  0 bes= 505 rho=6.0 t=10800s wall=834.7s
+[7/10] 1000 C slow s25 surv= 558 esc=  77 hid= 481 bites= 302 inj= 12 bes= 442 rho=7.3 t=10800s wall=761.2s
+[8/10] 1000 C slow s26 surv= 578 esc=  80 hid= 497 bites= 282 inj=  7 bes= 429 rho=6.3 t=10800s wall=807.6s
+[9/10] 1000 C slow s28 surv= 519 esc=  47 hid= 472 bites= 341 inj=  0 bes= 385 rho=6.0 t=10800s wall=461.2s
+[10/10] 1000 C slow s29 surv= 594 esc= 127 hid= 467 bites= 266 inj=  0 bes= 467 rho=5.9 t=10800s wall=551.4s
+saved ../out/h1000_C_slow_s20-29.json jobs 10 total 2117 s

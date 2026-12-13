@@ -1,0 +1,17 @@
+cpu: Intel(R) Xeon(R) 6973P-C  nproc: 4
+[1/15]  300 C fast s18 surv= 758 esc= 308 hid= 449 bites= 102 inj=  0 bes= 350 rho=6.3 t=10800s wall=120.4s
+[2/15]  300 C fast s15 surv= 729 esc= 219 hid= 509 bites= 131 inj=  0 bes= 343 rho=6.3 t=10800s wall=126.9s
+[3/15]  300 C fast s16 surv= 613 esc= 101 hid= 511 bites= 247 inj= 12 bes= 511 rho=7.9 t=10800s wall=189.6s
+[4/15]  300 C fast s17 surv= 584 esc= 100 hid= 484 bites= 276 inj= 48 bes= 484 rho=8.8 t=10800s wall=198.6s
+[5/15]  300 C fast s19 surv= 600 esc= 109 hid= 491 bites= 260 inj=  7 bes= 491 rho=6.9 t=10800s wall=135.9s
+[6/15]  300 C fast s20 surv= 617 esc= 131 hid= 486 bites= 243 inj=108 bes= 151 rho=10.4 t=10800s wall=197.0s
+[7/15]  300 C fast s21 surv= 608 esc=  99 hid= 509 bites= 252 inj=  0 bes= 509 rho=6.4 t=10800s wall=137.4s
+[8/15]  300 C fast s22 surv= 582 esc= 104 hid= 477 bites= 278 inj= 33 bes= 435 rho=8.0 t=10800s wall=173.2s
+[9/15]  300 C fast s23 surv= 621 esc=  92 hid= 529 bites= 239 inj=  0 bes= 487 rho=7.1 t=10800s wall=149.3s
+[10/15]  300 C fast s25 surv= 630 esc= 159 hid= 471 bites= 230 inj=  2 bes= 471 rho=6.6 t=10800s wall=136.4s
+[11/15]  300 C fast s24 surv= 570 esc=  67 hid= 503 bites= 290 inj= 23 bes= 503 rho=8.3 t=10800s wall=171.8s
+[12/15]  300 C fast s26 surv= 613 esc= 124 hid= 489 bites= 247 inj= 25 bes= 455 rho=8.2 t=10800s wall=144.9s
+[13/15]  300 C fast s27 surv= 590 esc=  75 hid= 513 bites= 270 inj=147 bes= 290 rho=10.4 t=10800s wall=197.4s
+[14/15]  300 C fast s28 surv= 586 esc=  82 hid= 503 bites= 274 inj=  4 bes= 503 rho=7.1 t=10800s wall=144.9s
+[15/15]  300 C fast s29 surv= 579 esc= 124 hid= 455 bites= 281 inj= 38 bes= 454 rho=8.2 t=10800s wall=135.5s
+saved ../out/h300_C_fast_s15-29.json jobs 15 total 632 s

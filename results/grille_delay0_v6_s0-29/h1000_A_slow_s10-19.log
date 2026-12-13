@@ -1,0 +1,12 @@
+cpu: AMD EPYC 7763 64-Core Processor  nproc: 4
+[1/10] 1000 A slow s11 surv= 807 esc=  14 hid= 793 bites=  53 inj=  0 bes= 565 rho=5.0 t=10800s wall=530.6s
+[2/10] 1000 A slow s10 surv= 811 esc=  21 hid= 790 bites=  49 inj=  0 bes= 635 rho=5.5 t=10800s wall=749.7s
+[3/10] 1000 A slow s12 surv= 820 esc=  14 hid= 804 bites=  40 inj=  0 bes= 521 rho=5.8 t=10800s wall=776.6s
+[4/10] 1000 A slow s13 surv= 824 esc=  15 hid= 806 bites=  36 inj=  0 bes= 523 rho=5.6 t=10800s wall=799.9s
+[5/10] 1000 A slow s14 surv= 820 esc=  20 hid= 799 bites=  40 inj=  0 bes= 678 rho=5.2 t=10800s wall=786.6s
+[6/10] 1000 A slow s16 surv= 791 esc=   4 hid= 784 bites=  69 inj=  0 bes= 499 rho=5.4 t=10800s wall=611.9s
+[7/10] 1000 A slow s17 surv= 825 esc=  16 hid= 808 bites=  35 inj=  0 bes= 808 rho=5.5 t=10800s wall=685.5s
+[8/10] 1000 A slow s15 surv= 832 esc=  22 hid= 810 bites=  28 inj=  0 bes= 495 rho=5.1 t=10800s wall=752.2s
+[9/10] 1000 A slow s18 surv= 823 esc=   5 hid= 818 bites=  37 inj=  0 bes= 609 rho=5.3 t=10800s wall=566.8s
+[10/10] 1000 A slow s19 surv= 834 esc=  18 hid= 816 bites=  26 inj=  0 bes= 678 rho=5.4 t=10800s wall=528.3s
+saved ../out/h1000_A_slow_s10-19.json jobs 10 total 1918 s
