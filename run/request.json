@@ -1,1 +1,1 @@
-{"tag": "act2_final_v6_s0-29", "act": 2, "hordes": [10, 30, 100, 300, 1000], "worlds": ["A", "B", "C"], "zombies": ["slow", "fast"], "seeds": "0-29", "chunks": {"300": 2, "1000": 3}}
+{"tag": "act1_final_v6_s0-29", "act": 1, "hordes": [0], "worlds": ["A", "B", "C"], "zombies": ["slow", "fast"], "seeds": "0-29", "chunks": {}}
