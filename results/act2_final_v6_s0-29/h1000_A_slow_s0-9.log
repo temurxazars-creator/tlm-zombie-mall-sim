@@ -1,0 +1,12 @@
+cpu: INTEL(R) XEON(R) PLATINUM 8573C  nproc: 4
+[1/10] 1000 A slow s2  surv= 806 esc=   5 hid= 801 bites=  54 inj=  0 bes= 628 rho=5.2 t=10800s wall=530.2s
+[2/10] 1000 A slow s3  surv= 803 esc=  11 hid= 792 bites=  57 inj=  0 bes= 780 rho=5.6 t=10800s wall=675.5s
+[3/10] 1000 A slow s1  surv= 844 esc=  12 hid= 831 bites=  16 inj=  0 bes= 697 rho=5.0 t=10800s wall=701.2s
+[4/10] 1000 A slow s0  surv= 812 esc=  13 hid= 799 bites=  48 inj=  0 bes= 606 rho=5.3 t=10800s wall=828.4s
+[5/10] 1000 A slow s4  surv= 801 esc=  15 hid= 786 bites=  59 inj=  0 bes= 641 rho=5.9 t=10800s wall=652.9s
+[6/10] 1000 A slow s5  surv= 830 esc=  11 hid= 818 bites=  30 inj=  0 bes= 507 rho=5.6 t=10800s wall=811.5s
+[7/10] 1000 A slow s6  surv= 840 esc=  20 hid= 820 bites=  20 inj=  0 bes= 677 rho=5.2 t=10800s wall=834.4s
+[8/10] 1000 A slow s7  surv= 806 esc=   3 hid= 803 bites=  54 inj=  0 bes= 714 rho=5.6 t=10800s wall=771.4s
+[9/10] 1000 A slow s8  surv= 796 esc=   7 hid= 787 bites=  64 inj=  0 bes= 743 rho=5.5 t=10800s wall=669.0s
+[10/10] 1000 A slow s9  surv= 817 esc=  10 hid= 807 bites=  43 inj=  0 bes= 687 rho=6.2 t=10800s wall=569.1s
+saved ../out/h1000_A_slow_s0-9.json jobs 10 total 2057 s

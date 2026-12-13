@@ -1,0 +1,12 @@
+cpu: AMD EPYC 9V45 96-Core Processor  nproc: 4
+[1/10] 1000 C slow s23 surv= 625 esc= 150 hid= 474 bites= 235 inj=  0 bes= 179 rho=5.8 t=10800s wall=353.7s
+[2/10] 1000 C slow s20 surv= 687 esc= 294 hid= 392 bites= 173 inj= 33 bes= 223 rho=7.4 t=10800s wall=420.5s
+[3/10] 1000 C slow s21 surv= 571 esc= 115 hid= 456 bites= 289 inj=  1 bes= 350 rho=6.3 t=10800s wall=463.0s
+[4/10] 1000 C slow s22 surv= 573 esc= 123 hid= 450 bites= 287 inj= 29 bes= 378 rho=7.6 t=10800s wall=480.8s
+[5/10] 1000 C slow s24 surv= 564 esc=  89 hid= 475 bites= 296 inj=  0 bes= 189 rho=5.9 t=10800s wall=471.4s
+[6/10] 1000 C slow s25 surv= 614 esc= 167 hid= 447 bites= 246 inj=  0 bes= 446 rho=6.2 t=10800s wall=418.6s
+[7/10] 1000 C slow s27 surv= 567 esc=  89 hid= 478 bites= 293 inj= 37 bes= 425 rho=7.1 t=10800s wall=439.2s
+[8/10] 1000 C slow s26 surv= 565 esc= 135 hid= 428 bites= 295 inj= 87 bes= 402 rho=8.0 t=10800s wall=483.4s
+[9/10] 1000 C slow s28 surv= 552 esc= 106 hid= 446 bites= 308 inj=  0 bes= 247 rho=6.0 t=10800s wall=303.8s
+[10/10] 1000 C slow s29 surv= 558 esc= 127 hid= 431 bites= 302 inj= 53 bes= 302 rho=8.1 t=10800s wall=364.6s
+saved ../out/h1000_C_slow_s20-29.json jobs 10 total 1205 s

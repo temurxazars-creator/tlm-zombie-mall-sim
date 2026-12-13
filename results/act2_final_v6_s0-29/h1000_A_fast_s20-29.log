@@ -1,0 +1,12 @@
+cpu: AMD EPYC 7763 64-Core Processor  nproc: 4
+[1/10] 1000 A fast s20 surv= 800 esc=  46 hid= 754 bites=  60 inj=  1 bes= 754 rho=8.2 t=10800s wall=422.6s
+[2/10] 1000 A fast s21 surv= 799 esc=  58 hid= 741 bites=  61 inj=  4 bes= 741 rho=8.8 t=10800s wall=522.5s
+[3/10] 1000 A fast s23 surv= 766 esc=  50 hid= 716 bites=  94 inj=  4 bes= 709 rho=8.7 t=10800s wall=534.5s
+[4/10] 1000 A fast s22 surv= 720 esc=  37 hid= 683 bites= 140 inj=  7 bes= 683 rho=9.4 t=10800s wall=619.0s
+[5/10] 1000 A fast s24 surv= 784 esc=  35 hid= 749 bites=  76 inj=  0 bes= 749 rho=7.8 t=10800s wall=279.4s
+[6/10] 1000 A fast s25 surv= 785 esc=  15 hid= 770 bites=  75 inj=  2 bes= 765 rho=9.0 t=10800s wall=463.2s
+[7/10] 1000 A fast s26 surv= 792 esc=  33 hid= 758 bites=  68 inj=  1 bes= 758 rho=9.1 t=10800s wall=456.8s
+[8/10] 1000 A fast s27 surv= 796 esc=  57 hid= 739 bites=  64 inj=  0 bes= 738 rho=9.2 t=10800s wall=399.5s
+[9/10] 1000 A fast s28 surv= 724 esc=  20 hid= 704 bites= 136 inj=  2 bes= 703 rho=8.1 t=10800s wall=475.6s
+[10/10] 1000 A fast s29 surv= 766 esc=  62 hid= 704 bites=  94 inj=  1 bes= 704 rho=8.1 t=10800s wall=327.5s
+saved ../out/h1000_A_fast_s20-29.json jobs 10 total 1314 s

@@ -1,0 +1,12 @@
+cpu: AMD EPYC 9V45 96-Core Processor  nproc: 4
+[1/10] 1000 B fast s13 surv= 688 esc= 688 hid=   0 bites= 172 inj=  0 bes=   0 rho=8.4 t=6370s wall=94.8s
+[2/10] 1000 B fast s12 surv= 737 esc= 737 hid=   0 bites= 123 inj=  1 bes=   0 rho=7.9 t=9258s wall=113.7s
+[3/10] 1000 B fast s10 surv= 649 esc= 649 hid=   0 bites= 211 inj= 29 bes=   0 rho=7.3 t=10800s wall=156.8s
+[4/10] 1000 B fast s11 surv= 697 esc= 697 hid=   0 bites= 163 inj=  4 bes=   0 rho=8.9 t=9294s wall=187.4s
+[5/10] 1000 B fast s15 surv= 729 esc= 729 hid=   0 bites= 131 inj=  1 bes=   0 rho=7.9 t=10480s wall=163.0s
+[6/10] 1000 B fast s17 surv= 679 esc= 679 hid=   0 bites= 181 inj=  3 bes=   0 rho=8.7 t=10161s wall=144.8s
+[7/10] 1000 B fast s14 surv= 665 esc= 665 hid=   0 bites= 195 inj= 15 bes=   0 rho=9.4 t=10800s wall=282.2s
+[8/10] 1000 B fast s16 surv= 688 esc= 688 hid=   0 bites= 172 inj=  4 bes=   0 rho=9.3 t=10162s wall=253.4s
+[9/10] 1000 B fast s19 surv= 622 esc= 622 hid=   0 bites= 238 inj= 38 bes=   0 rho=8.2 t=10800s wall=96.3s
+[10/10] 1000 B fast s18 surv= 565 esc= 565 hid=   0 bites= 295 inj=157 bes=   0 rho=9.9 t=10800s wall=244.1s
+saved ../out/h1000_B_fast_s10-19.json jobs 10 total 522 s

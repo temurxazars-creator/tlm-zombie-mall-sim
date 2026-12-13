@@ -1,0 +1,32 @@
+cpu: Intel(R) Xeon(R) 6975P-C  nproc: 4
+[1/30]   10 B fast s1  surv= 846 esc= 843 hid=   1 bites=  14 inj=  0 bes=   0 rho=4.3 t=10800s wall=24.2s
+[2/30]   10 B fast s0  surv= 846 esc= 841 hid=   0 bites=  14 inj=  0 bes=   0 rho=4.0 t=10800s wall=24.7s
+[3/30]   10 B fast s2  surv= 850 esc= 849 hid=   0 bites=  10 inj=  0 bes=   0 rho=5.3 t=10800s wall=25.2s
+[4/30]   10 B fast s3  surv= 841 esc= 836 hid=   0 bites=  19 inj=  0 bes=   0 rho=5.0 t=10800s wall=25.5s
+[5/30]   10 B fast s7  surv= 850 esc= 850 hid=   0 bites=  10 inj=  0 bes=   0 rho=4.2 t=7706s wall=10.8s
+[6/30]   10 B fast s6  surv= 855 esc= 853 hid=   0 bites=   5 inj=  0 bes=   0 rho=3.8 t=10800s wall=13.4s
+[7/30]   10 B fast s5  surv= 852 esc= 845 hid=   0 bites=   8 inj=  0 bes=   0 rho=3.7 t=10800s wall=14.3s
+[8/30]   10 B fast s4  surv= 845 esc= 842 hid=   0 bites=  15 inj=  0 bes=   0 rho=4.7 t=10800s wall=14.9s
+[9/30]   10 B fast s8  surv= 848 esc= 845 hid=   1 bites=  12 inj=  0 bes=   0 rho=3.9 t=10800s wall=13.7s
+[10/30]   10 B fast s9  surv= 845 esc= 844 hid=   0 bites=  15 inj=  0 bes=   0 rho=4.1 t=10800s wall=13.8s
+[11/30]   10 B fast s11 surv= 840 esc= 839 hid=   0 bites=  20 inj=  0 bes=   0 rho=3.5 t=10800s wall=13.5s
+[12/30]   10 B fast s10 surv= 851 esc= 849 hid=   0 bites=   9 inj=  0 bes=   0 rho=3.9 t=10800s wall=15.0s
+[13/30]   10 B fast s12 surv= 847 esc= 846 hid=   0 bites=  13 inj=  0 bes=   0 rho=3.8 t=10800s wall=12.9s
+[14/30]   10 B fast s13 surv= 849 esc= 845 hid=   0 bites=  11 inj=  0 bes=   0 rho=4.2 t=10800s wall=13.7s
+[15/30]   10 B fast s14 surv= 842 esc= 838 hid=   0 bites=  18 inj=  0 bes=   0 rho=4.5 t=10800s wall=13.7s
+[16/30]   10 B fast s15 surv= 843 esc= 841 hid=   0 bites=  17 inj=  0 bes=   0 rho=4.0 t=10800s wall=13.4s
+[17/30]   10 B fast s16 surv= 845 esc= 839 hid=   0 bites=  15 inj=  0 bes=   0 rho=4.8 t=10800s wall=14.2s
+[18/30]   10 B fast s18 surv= 846 esc= 843 hid=   0 bites=  14 inj=  0 bes=   0 rho=4.3 t=10800s wall=13.5s
+[19/30]   10 B fast s17 surv= 851 esc= 846 hid=   0 bites=   9 inj=  0 bes=   0 rho=4.0 t=10800s wall=13.9s
+[20/30]   10 B fast s19 surv= 849 esc= 844 hid=   0 bites=  11 inj=  0 bes=   0 rho=3.6 t=10800s wall=14.0s
+[21/30]   10 B fast s21 surv= 852 esc= 852 hid=   0 bites=   8 inj=  0 bes=   0 rho=3.9 t=4385s wall=6.7s
+[22/30]   10 B fast s20 surv= 844 esc= 843 hid=   0 bites=  16 inj=  0 bes=   0 rho=4.2 t=10800s wall=13.3s
+[23/30]   10 B fast s22 surv= 847 esc= 846 hid=   0 bites=  13 inj=  0 bes=   0 rho=4.1 t=10800s wall=13.2s
+[24/30]   10 B fast s23 surv= 851 esc= 849 hid=   0 bites=   9 inj=  0 bes=   0 rho=4.6 t=10800s wall=13.2s
+[25/30]   10 B fast s24 surv= 853 esc= 841 hid=   1 bites=   7 inj=  0 bes=   0 rho=5.2 t=10800s wall=15.6s
+[26/30]   10 B fast s26 surv= 847 esc= 847 hid=   0 bites=  13 inj=  0 bes=   0 rho=4.1 t=7572s wall=10.5s
+[27/30]   10 B fast s25 surv= 848 esc= 843 hid=   1 bites=  12 inj=  0 bes=   0 rho=4.8 t=10800s wall=14.2s
+[28/30]   10 B fast s27 surv= 852 esc= 844 hid=   0 bites=   8 inj=  0 bes=   0 rho=4.3 t=10800s wall=14.5s
+[29/30]   10 B fast s29 surv= 848 esc= 844 hid=   0 bites=  12 inj=  0 bes=   0 rho=3.8 t=10800s wall=9.2s
+[30/30]   10 B fast s28 surv= 843 esc= 833 hid=   1 bites=  17 inj=  0 bes=   0 rho=5.3 t=10800s wall=11.9s
+saved ../out/h10_B_fast_s0-29.json jobs 30 total 115 s

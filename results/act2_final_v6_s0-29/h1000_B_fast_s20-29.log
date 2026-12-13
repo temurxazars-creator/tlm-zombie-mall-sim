@@ -1,0 +1,12 @@
+cpu: Intel(R) Xeon(R) 6975P-C  nproc: 4
+[1/10] 1000 B fast s23 surv= 608 esc= 608 hid=   0 bites= 252 inj=  1 bes=   0 rho=8.7 t=10800s wall=205.9s
+[2/10] 1000 B fast s22 surv= 678 esc= 678 hid=   0 bites= 182 inj=  3 bes=   0 rho=8.6 t=8672s wall=233.8s
+[3/10] 1000 B fast s21 surv= 687 esc= 687 hid=   0 bites= 173 inj= 38 bes=   0 rho=9.5 t=7683s wall=275.7s
+[4/10] 1000 B fast s20 surv= 743 esc= 743 hid=   0 bites= 117 inj=  2 bes=   0 rho=8.7 t=10108s wall=328.8s
+[5/10] 1000 B fast s25 surv= 693 esc= 693 hid=   0 bites= 167 inj=  3 bes=   0 rho=9.1 t=7885s wall=218.0s
+[6/10] 1000 B fast s24 surv= 640 esc= 639 hid=   0 bites= 220 inj= 86 bes=   0 rho=10.3 t=10800s wall=258.8s
+[7/10] 1000 B fast s26 surv= 680 esc= 680 hid=   0 bites= 180 inj=  5 bes=   0 rho=8.1 t=7874s wall=232.8s
+[8/10] 1000 B fast s27 surv= 729 esc= 729 hid=   0 bites= 131 inj=  2 bes=   0 rho=9.0 t=7302s wall=191.7s
+[9/10] 1000 B fast s29 surv= 675 esc= 675 hid=   0 bites= 185 inj=  7 bes=   0 rho=9.1 t=7483s wall=133.5s
+[10/10] 1000 B fast s28 surv= 565 esc= 565 hid=   0 bites= 295 inj=  0 bes=   0 rho=8.3 t=7883s wall=178.7s
+saved ../out/h1000_B_fast_s20-29.json jobs 10 total 632 s

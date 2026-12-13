@@ -1,0 +1,32 @@
+cpu: Intel(R) Xeon(R) 6975P-C  nproc: 4
+[1/30]  100 B slow s0  surv= 835 esc= 830 hid=   0 bites=  25 inj= 12 bes=   0 rho=6.8 t=10800s wall=50.4s
+[2/30]  100 B slow s4  surv= 783 esc= 774 hid=   1 bites=  77 inj= 19 bes=   0 rho=6.5 t=10800s wall=35.7s
+[3/30]  100 B slow s3  surv= 621 esc= 611 hid=   0 bites= 239 inj= 97 bes=   0 rho=8.2 t=10800s wall=99.3s
+[4/30]  100 B slow s5  surv= 852 esc= 845 hid=   0 bites=   8 inj=  0 bes=   0 rho=5.8 t=10800s wall=26.9s
+[5/30]  100 B slow s2  surv= 693 esc= 680 hid=   1 bites= 159 inj=136 bes=   0 rho=8.1 t=10800s wall=116.6s
+[6/30]  100 B slow s1  surv= 604 esc= 586 hid=   1 bites= 227 inj=220 bes=   0 rho=8.0 t=10800s wall=146.3s
+[7/30]  100 B slow s6  surv= 691 esc= 682 hid=   0 bites= 169 inj=122 bes=   0 rho=7.9 t=10800s wall=93.4s
+[8/30]  100 B slow s7  surv= 651 esc= 642 hid=   0 bites= 209 inj=138 bes=   0 rho=7.9 t=10800s wall=101.1s
+[9/30]  100 B slow s8  surv= 537 esc= 534 hid=   0 bites= 323 inj=201 bes=   0 rho=8.1 t=10800s wall=139.4s
+[10/30]  100 B slow s10 surv= 673 esc= 665 hid=   1 bites= 187 inj=123 bes=   0 rho=7.9 t=10800s wall=88.7s
+[11/30]  100 B slow s9  surv= 534 esc= 520 hid=   1 bites= 326 inj=221 bes=   0 rho=8.2 t=10800s wall=148.7s
+[12/30]  100 B slow s11 surv= 689 esc= 671 hid=   1 bites= 171 inj=116 bes=   0 rho=7.9 t=10800s wall=101.2s
+[13/30]  100 B slow s13 surv= 716 esc= 708 hid=   1 bites= 144 inj= 62 bes=   0 rho=7.8 t=10800s wall=56.4s
+[14/30]  100 B slow s12 surv= 570 esc= 564 hid=   1 bites= 290 inj=135 bes=   0 rho=7.8 t=10800s wall=106.5s
+[15/30]  100 B slow s15 surv= 739 esc= 731 hid=   1 bites= 121 inj= 70 bes=   0 rho=8.5 t=10800s wall=63.3s
+[16/30]  100 B slow s14 surv= 696 esc= 692 hid=   1 bites= 164 inj=120 bes=   0 rho=8.1 t=10800s wall=95.5s
+[17/30]  100 B slow s16 surv= 747 esc= 743 hid=   0 bites= 113 inj= 56 bes=   0 rho=7.7 t=10800s wall=56.3s
+[18/30]  100 B slow s18 surv= 672 esc= 658 hid=   1 bites= 188 inj=126 bes=   0 rho=7.7 t=10800s wall=86.5s
+[19/30]  100 B slow s19 surv= 651 esc= 644 hid=   1 bites= 209 inj=103 bes=   0 rho=8.0 t=10800s wall=78.3s
+[20/30]  100 B slow s17 surv= 655 esc= 636 hid=   1 bites= 180 inj=150 bes=   0 rho=7.8 t=10800s wall=117.3s
+[21/30]  100 B slow s20 surv= 616 esc= 604 hid=   1 bites= 244 inj=138 bes=   0 rho=8.0 t=10800s wall=109.8s
+[22/30]  100 B slow s23 surv= 815 esc= 813 hid=   0 bites=  45 inj= 26 bes=   0 rho=7.3 t=10800s wall=35.4s
+[23/30]  100 B slow s21 surv= 666 esc= 659 hid=   1 bites= 194 inj= 72 bes=   0 rho=7.6 t=10800s wall=67.6s
+[24/30]  100 B slow s22 surv= 718 esc= 713 hid=   1 bites= 142 inj=100 bes=   0 rho=7.9 t=10800s wall=75.0s
+[25/30]  100 B slow s25 surv= 667 esc= 658 hid=   0 bites= 193 inj=128 bes=   0 rho=8.1 t=10800s wall=90.5s
+[26/30]  100 B slow s26 surv= 713 esc= 699 hid=   0 bites= 147 inj=101 bes=   0 rho=8.0 t=10800s wall=81.3s
+[27/30]  100 B slow s24 surv= 614 esc= 602 hid=   1 bites= 245 inj=182 bes=   0 rho=8.1 t=10800s wall=131.6s
+[28/30]  100 B slow s27 surv= 570 esc= 557 hid=   1 bites= 289 inj=209 bes=   0 rho=8.2 t=10800s wall=137.2s
+[29/30]  100 B slow s29 surv= 604 esc= 587 hid=   1 bites= 256 inj=158 bes=   0 rho=8.4 t=10800s wall=97.2s
+[30/30]  100 B slow s28 surv= 553 esc= 535 hid=   0 bites= 299 inj=231 bes=   0 rho=8.3 t=10800s wall=119.2s
+saved ../out/h100_B_slow_s0-29.json jobs 30 total 726 s

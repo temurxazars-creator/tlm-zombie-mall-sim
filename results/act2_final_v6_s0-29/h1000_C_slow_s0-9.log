@@ -1,0 +1,12 @@
+cpu: Intel(R) Xeon(R) 6975P-C  nproc: 4
+[1/10] 1000 C slow s1  surv= 586 esc= 122 hid= 464 bites= 274 inj=  0 bes= 383 rho=5.8 t=10800s wall=473.6s
+[2/10] 1000 C slow s0  surv= 615 esc= 165 hid= 450 bites= 245 inj=  0 bes= 274 rho=6.0 t=10800s wall=598.1s
+[3/10] 1000 C slow s2  surv= 569 esc= 115 hid= 454 bites= 291 inj=  7 bes= 435 rho=6.4 t=10800s wall=598.5s
+[4/10] 1000 C slow s3  surv= 553 esc=  83 hid= 470 bites= 307 inj=  0 bes= 328 rho=6.4 t=10800s wall=648.0s
+[5/10] 1000 C slow s4  surv= 553 esc= 113 hid= 440 bites= 307 inj=  8 bes= 311 rho=6.3 t=10800s wall=554.1s
+[6/10] 1000 C slow s6  surv= 622 esc= 144 hid= 478 bites= 238 inj=  0 bes= 398 rho=5.7 t=10800s wall=496.5s
+[7/10] 1000 C slow s5  surv= 580 esc= 113 hid= 467 bites= 280 inj= 23 bes= 433 rho=7.4 t=10800s wall=598.8s
+[8/10] 1000 C slow s7  surv= 578 esc= 114 hid= 464 bites= 282 inj= 45 bes= 357 rho=7.7 t=10800s wall=654.5s
+[9/10] 1000 C slow s8  surv= 556 esc= 106 hid= 450 bites= 304 inj= 36 bes= 310 rho=7.5 t=10800s wall=439.4s
+[10/10] 1000 C slow s9  surv= 568 esc= 106 hid= 462 bites= 292 inj=  0 bes= 407 rho=6.0 t=10800s wall=490.6s
+saved ../out/h1000_C_slow_s0-9.json jobs 10 total 1587 s

@@ -1,0 +1,12 @@
+cpu: Intel(R) Xeon(R) 6973P-C  nproc: 4
+[1/10] 1000 A fast s3  surv= 776 esc=  78 hid= 697 bites=  84 inj=  1 bes= 659 rho=7.7 t=10800s wall=216.0s
+[2/10] 1000 A fast s1  surv= 749 esc=  67 hid= 682 bites= 111 inj=  2 bes= 682 rho=7.7 t=10800s wall=399.5s
+[3/10] 1000 A fast s2  surv= 741 esc=  42 hid= 699 bites= 119 inj=  3 bes= 677 rho=9.2 t=10800s wall=469.0s
+[4/10] 1000 A fast s0  surv= 761 esc=  29 hid= 732 bites=  99 inj=  3 bes= 732 rho=10.2 t=10800s wall=526.0s
+[5/10] 1000 A fast s4  surv= 743 esc=  37 hid= 706 bites= 117 inj=  2 bes= 704 rho=9.1 t=10800s wall=313.8s
+[6/10] 1000 A fast s8  surv= 729 esc=  34 hid= 695 bites= 131 inj=  1 bes= 694 rho=8.9 t=10800s wall=294.7s
+[7/10] 1000 A fast s7  surv= 810 esc=  13 hid= 797 bites=  50 inj=  3 bes= 797 rho=8.6 t=10800s wall=380.2s
+[8/10] 1000 A fast s6  surv= 788 esc=  17 hid= 771 bites=  72 inj=  3 bes= 770 rho=9.4 t=10800s wall=475.6s
+[9/10] 1000 A fast s5  surv= 779 esc=  41 hid= 738 bites=  81 inj=  8 bes= 737 rho=8.8 t=10800s wall=555.4s
+[10/10] 1000 A fast s9  surv= 793 esc=  40 hid= 753 bites=  67 inj=  1 bes= 753 rho=9.1 t=10800s wall=308.3s
+saved ../out/h1000_A_fast_s0-9.json jobs 10 total 1134 s

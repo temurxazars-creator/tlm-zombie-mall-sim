@@ -1,0 +1,12 @@
+cpu: INTEL(R) XEON(R) PLATINUM 8573C  nproc: 4
+[1/10] 1000 C fast s0  surv= 526 esc= 114 hid= 412 bites= 334 inj=  9 bes= 411 rho=9.6 t=10800s wall=339.2s
+[2/10] 1000 C fast s3  surv= 546 esc= 118 hid= 428 bites= 314 inj=  3 bes= 428 rho=9.4 t=10800s wall=445.4s
+[3/10] 1000 C fast s1  surv= 572 esc= 122 hid= 449 bites= 288 inj=  7 bes= 449 rho=10.4 t=10800s wall=449.9s
+[4/10] 1000 C fast s2  surv= 513 esc=  91 hid= 422 bites= 347 inj=  6 bes= 422 rho=8.7 t=10800s wall=485.3s
+[5/10] 1000 C fast s5  surv= 648 esc= 198 hid= 449 bites= 212 inj=  6 bes= 449 rho=8.8 t=10800s wall=299.4s
+[6/10] 1000 C fast s7  surv= 612 esc= 181 hid= 431 bites= 248 inj=  8 bes= 430 rho=7.7 t=10800s wall=264.1s
+[7/10] 1000 C fast s4  surv= 538 esc= 106 hid= 432 bites= 322 inj=  1 bes= 413 rho=9.3 t=10800s wall=489.6s
+[8/10] 1000 C fast s6  surv= 572 esc= 128 hid= 444 bites= 288 inj=  1 bes= 444 rho=9.4 t=10800s wall=472.0s
+[9/10] 1000 C fast s8  surv= 586 esc= 179 hid= 407 bites= 274 inj= 57 bes= 407 rho=9.3 t=10800s wall=269.9s
+[10/10] 1000 C fast s9  surv= 554 esc= 112 hid= 442 bites= 306 inj=110 bes= 431 rho=9.8 t=10800s wall=328.1s
+saved ../out/h1000_C_fast_s0-9.json jobs 10 total 1079 s
