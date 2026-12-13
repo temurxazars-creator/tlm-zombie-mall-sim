@@ -902,6 +902,8 @@ class ZombieMall:
         for k in range(len(self.store_open)):
             if self.store_open[k] == 0:
                 continue
+            if not p["ANCHOR_LOCKDOWN"] and self.m.store_ids[k] < 100:   # counter-test: anchors stay open
+                continue
             if np.isfinite(self.closing_end[k]):
                 if t >= self.closing_end[k]:
                     self._close(k, iy, ix)

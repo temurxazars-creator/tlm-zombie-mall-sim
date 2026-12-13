@@ -50,6 +50,7 @@ ZOMBIE_WANDER_TURN = 0.2 # rad/s random turning when no human in sight (ASSUMED)
 GRILLE_TRIGGER_R = 20.0  # ASSUMED: staff start closing when a zombie is this close to the storefront
 GRILLE_ALERT_DELAY = 30.0  # ASSUMED: or this many seconds after the alarm reaches the store
 GRILLE_CLOSE_S = 15.0    # D3 ASSUMED closing time; sweep 8-30
+ANCHOR_LOCKDOWN = True   # ASSUMED: department stores pull their mall-side grilles like the small stores (False = test only)
 
 # ---- crowd policy per world (named characters keep their own rule in every world) -------------------------------
 # A "Hide": the Dawn of the Dead plan.  B "Run": everyone heads for an exit.  C "Mixed": shares ASSUMED, swept.
