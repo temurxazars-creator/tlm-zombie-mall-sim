@@ -1,0 +1,17 @@
+reg            2806c12726b453a1 MATCH
+wall           d58905660dc28bb5 MATCH
+inside         9ec607d4a07a3e78 MATCH
+walk_pub       5a36a74d98c3a90d MATCH
+walk_staff     330b087a54b85e87 MATCH
+door_store     405247404660d633 MATCH
+exit_id        a628535b263e6594 MATCH
+staff_door     8bc93233576a44e1 MATCH
+staff_exit     1306ea9363668c5b MATCH
+store_fields   d1969bbe6603469c MATCH
+store_ids      f0a29fc8ce7793c2 MATCH
+exit_fields    28fca462a7868948 MATCH
+staff_field    96ce8ba16126d842 MATCH
+n_stores       dd3168a635e96276 MATCH
+n_exits        a111f275cc2e7588 MATCH
+meta_json      a1e0f7077a73bef6 MATCH
+LAYOUT IDENTICAL TO LOCAL

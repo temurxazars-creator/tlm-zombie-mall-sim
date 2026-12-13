@@ -1,0 +1,4 @@
+cpu: AMD EPYC 7763 64-Core Processor  nproc: 2
+[1/2]   10 C fast s1  surv= 840 esc= 388 hid= 452 bites=  20 inj=  0 bes=  86 rho=4.7 t=10800s wall=94.4s
+[2/2]   10 C fast s0  surv= 848 esc= 413 hid= 433 bites=  12 inj=  0 bes= 190 rho=3.8 t=10800s wall=95.1s
+saved ../out/h10_C_fast_s0-1.json jobs 2 total 96 s
