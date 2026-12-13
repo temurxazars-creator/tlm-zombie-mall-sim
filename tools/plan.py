@@ -22,3 +22,4 @@ for h in q["hordes"]:
 print("matrix=" + json.dumps(jobs))
 print("tag=" + q["tag"])
 print("act=" + str(q.get("act", 2)))
+print("set=" + q.get("set", ""))

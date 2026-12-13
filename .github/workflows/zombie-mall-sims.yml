@@ -20,6 +20,7 @@ jobs:
       matrix: ${{ steps.plan.outputs.matrix }}
       tag: ${{ steps.plan.outputs.tag }}
       act: ${{ steps.plan.outputs.act }}
+      set: ${{ steps.plan.outputs.set }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -69,7 +70,7 @@ jobs:
           { echo "cpu: $(lscpu | grep 'Model name' | sed 's/.*: *//')  nproc: $(nproc)"; } | tee ../out/${{ matrix.name }}.log
           python -I scenes/zm_batch.py --act ${{ needs.prepare.outputs.act }} --horde ${{ matrix.horde }} \
             --worlds ${{ matrix.world }} --zombies ${{ matrix.zombie }} --seeds ${{ matrix.seeds }} \
-            --procs $(nproc) --out ../out/${{ matrix.name }}.json 2>&1 | tee -a ../out/${{ matrix.name }}.log
+            --set "${{ needs.prepare.outputs.set }}" --procs $(nproc) --out ../out/${{ matrix.name }}.json 2>&1 | tee -a ../out/${{ matrix.name }}.log
           test -f ../out/${{ matrix.name }}.json
       - if: always()
         uses: actions/upload-artifact@v4
