@@ -1,0 +1,12 @@
+cpu: AMD EPYC 9V74 80-Core Processor  nproc: 4
+[1/10]  300 B slow s21 surv=1320 esc=1311 hid=   1 bites= 340 inj=253 bes=   0 rho=7.8 t=10800s wall=268.0s
+[2/10]  300 B slow s23 surv=1049 esc=1015 hid=   1 bites= 462 inj=464 bes=   0 rho=8.2 t=10800s wall=431.6s
+[3/10]  300 B slow s22 surv=1091 esc=1055 hid=   1 bites= 439 inj=491 bes=   0 rho=8.1 t=10800s wall=487.5s
+[4/10]  300 B slow s20 surv=1058 esc= 992 hid=   1 bites= 351 inj=521 bes=   0 rho=8.0 t=10800s wall=492.5s
+[5/10]  300 B slow s24 surv=1043 esc= 964 hid=   1 bites= 312 inj=493 bes=   0 rho=8.0 t=10800s wall=436.2s
+[6/10]  300 B slow s25 surv=1025 esc= 984 hid=   1 bites= 431 inj=509 bes=   0 rho=8.0 t=10800s wall=469.2s
+[7/10]  300 B slow s26 surv=1120 esc=1102 hid=   1 bites= 488 inj=482 bes=   0 rho=8.5 t=10800s wall=414.6s
+[8/10]  300 B slow s27 surv=1020 esc= 961 hid=   1 bites= 393 inj=542 bes=   0 rho=8.2 t=10800s wall=467.9s
+[9/10]  300 B slow s28 surv=1060 esc=1004 hid=   1 bites= 418 inj=496 bes=   0 rho=8.2 t=10800s wall=420.7s
+[10/10]  300 B slow s29 surv=1062 esc=1036 hid=   1 bites= 502 inj=497 bes=   0 rho=8.1 t=10800s wall=286.7s
+saved ../out/h300_B_slow_s20-29.json jobs 10 total 1188 s

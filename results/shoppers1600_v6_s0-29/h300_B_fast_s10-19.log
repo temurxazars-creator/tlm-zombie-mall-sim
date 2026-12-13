@@ -1,0 +1,12 @@
+cpu: Intel(R) Xeon(R) 6975P-C  nproc: 4
+[1/10]  300 B fast s13 surv=1213 esc=1213 hid=   0 bites= 447 inj=150 bes=   0 rho=9.4 t=10800s wall=154.1s
+[2/10]  300 B fast s14 surv=1453 esc=1453 hid=   0 bites= 207 inj=  0 bes=   0 rho=6.3 t=5044s wall=32.9s
+[3/10]  300 B fast s12 surv=1215 esc=1213 hid=   0 bites= 445 inj=216 bes=   0 rho=10.0 t=10800s wall=200.8s
+[4/10]  300 B fast s10 surv=1220 esc=1220 hid=   0 bites= 440 inj=231 bes=   0 rho=10.5 t=10800s wall=213.6s
+[5/10]  300 B fast s11 surv=1200 esc=1200 hid=   0 bites= 460 inj=264 bes=   0 rho=9.5 t=10800s wall=236.9s
+[6/10]  300 B fast s15 surv=1360 esc=1360 hid=   0 bites= 300 inj=112 bes=   0 rho=9.0 t=10800s wall=125.3s
+[7/10]  300 B fast s16 surv=1304 esc=1304 hid=   0 bites= 356 inj=188 bes=   0 rho=10.5 t=10800s wall=175.4s
+[8/10]  300 B fast s19 surv=1247 esc=1245 hid=   0 bites= 413 inj=208 bes=   0 rho=10.6 t=10800s wall=143.9s
+[9/10]  300 B fast s17 surv=1129 esc=1126 hid=   0 bites= 531 inj=407 bes=   0 rho=10.7 t=10800s wall=278.1s
+[10/10]  300 B fast s18 surv=1123 esc=1122 hid=   0 bites= 537 inj=353 bes=   0 rho=11.0 t=10800s wall=258.8s
+saved ../out/h300_B_fast_s10-19.json jobs 10 total 497 s

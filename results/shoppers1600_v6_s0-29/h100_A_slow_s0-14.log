@@ -1,0 +1,17 @@
+cpu: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz  nproc: 4
+[1/15]  100 A slow s1  surv=1633 esc=  41 hid=1583 bites=  27 inj=  0 bes= 936 rho=4.8 t=10800s wall=513.7s
+[2/15]  100 A slow s3  surv=1636 esc=  77 hid=1558 bites=  24 inj=  0 bes= 972 rho=4.7 t=10800s wall=516.2s
+[3/15]  100 A slow s2  surv=1617 esc=  20 hid=1588 bites=  43 inj=  0 bes= 560 rho=5.8 t=10800s wall=528.5s
+[4/15]  100 A slow s0  surv=1619 esc= 109 hid=1507 bites=  41 inj=  0 bes=1078 rho=5.4 t=10800s wall=530.0s
+[5/15]  100 A slow s4  surv=1618 esc=  63 hid=1555 bites=  42 inj=  0 bes= 954 rho=5.1 t=10800s wall=505.9s
+[6/15]  100 A slow s5  surv=1628 esc=  93 hid=1525 bites=  32 inj=  0 bes= 959 rho=4.9 t=10800s wall=507.3s
+[7/15]  100 A slow s6  surv=1621 esc=  44 hid=1577 bites=  39 inj=  0 bes=1208 rho=5.1 t=10800s wall=497.5s
+[8/15]  100 A slow s7  surv=1626 esc=  51 hid=1563 bites=  34 inj=  0 bes= 676 rho=5.2 t=10800s wall=517.9s
+[9/15]  100 A slow s9  surv=1624 esc=  64 hid=1559 bites=  36 inj=  0 bes= 672 rho=4.9 t=10800s wall=498.1s
+[10/15]  100 A slow s11 surv=1601 esc=  74 hid=1527 bites=  59 inj=  0 bes=1064 rho=5.0 t=10800s wall=481.9s
+[11/15]  100 A slow s10 surv=1623 esc=  85 hid=1538 bites=  37 inj=  0 bes= 530 rho=4.6 t=10800s wall=506.8s
+[12/15]  100 A slow s8  surv=1605 esc=  43 hid=1561 bites=  55 inj=  0 bes= 926 rho=5.4 t=10800s wall=523.3s
+[13/15]  100 A slow s13 surv=1607 esc=  40 hid=1485 bites=  53 inj=  0 bes= 552 rho=5.0 t=10800s wall=397.5s
+[14/15]  100 A slow s14 surv=1631 esc=  54 hid=1564 bites=  29 inj=  0 bes= 934 rho=5.1 t=10800s wall=433.0s
+[15/15]  100 A slow s12 surv=1619 esc=  61 hid=1555 bites=  41 inj=  0 bes=1068 rho=5.0 t=10800s wall=449.7s
+saved ../out/h100_A_slow_s0-14.json jobs 15 total 1972 s

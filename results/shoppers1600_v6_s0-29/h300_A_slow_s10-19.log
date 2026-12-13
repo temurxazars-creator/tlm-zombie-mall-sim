@@ -1,0 +1,12 @@
+cpu: AMD EPYC 7763 64-Core Processor  nproc: 4
+[1/10]  300 A slow s12 surv=1604 esc=  46 hid=1554 bites=  56 inj=  0 bes= 808 rho=4.7 t=10800s wall=576.4s
+[2/10]  300 A slow s11 surv=1613 esc=  20 hid=1587 bites=  47 inj=  0 bes=1218 rho=5.2 t=10800s wall=577.1s
+[3/10]  300 A slow s10 surv=1628 esc=  13 hid=1596 bites=  32 inj=  0 bes= 620 rho=5.0 t=10800s wall=596.4s
+[4/10]  300 A slow s13 surv=1564 esc=  70 hid=1493 bites=  96 inj=  0 bes=1213 rho=5.3 t=10800s wall=652.9s
+[5/10]  300 A slow s16 surv=1615 esc=  64 hid=1549 bites=  45 inj=  0 bes=1004 rho=5.3 t=10800s wall=606.3s
+[6/10]  300 A slow s14 surv=1544 esc=  96 hid=1448 bites= 116 inj=  0 bes= 789 rho=5.9 t=10800s wall=627.3s
+[7/10]  300 A slow s15 surv=1596 esc=  15 hid=1572 bites=  64 inj=  0 bes= 926 rho=5.5 t=10800s wall=639.8s
+[8/10]  300 A slow s17 surv=1633 esc=  15 hid=1617 bites=  27 inj=  0 bes= 716 rho=4.9 t=10800s wall=618.2s
+[9/10]  300 A slow s19 surv=1616 esc=  41 hid=1575 bites=  44 inj=  0 bes= 510 rho=5.2 t=10800s wall=421.3s
+[10/10]  300 A slow s18 surv=1637 esc=  13 hid=1623 bites=  23 inj=  0 bes=1387 rho=4.9 t=10800s wall=466.2s
+saved ../out/h300_A_slow_s10-19.json jobs 10 total 1670 s

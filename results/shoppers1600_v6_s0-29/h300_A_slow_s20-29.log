@@ -1,0 +1,12 @@
+cpu: INTEL(R) XEON(R) PLATINUM 8573C  nproc: 4
+[1/10]  300 A slow s23 surv=1640 esc=  18 hid=1559 bites=  20 inj=  0 bes= 620 rho=4.8 t=10800s wall=556.7s
+[2/10]  300 A slow s22 surv=1613 esc=  21 hid=1587 bites=  47 inj=  0 bes= 203 rho=4.9 t=10800s wall=557.1s
+[3/10]  300 A slow s20 surv=1572 esc=  11 hid=1558 bites=  88 inj=  0 bes=1055 rho=5.2 t=10800s wall=624.4s
+[4/10]  300 A slow s21 surv=1631 esc=  18 hid=1611 bites=  29 inj=  0 bes=1112 rho=5.0 t=10800s wall=647.6s
+[5/10]  300 A slow s25 surv=1604 esc=  45 hid=1547 bites=  56 inj=  0 bes= 516 rho=5.3 t=10800s wall=537.9s
+[6/10]  300 A slow s24 surv=1608 esc=  36 hid=1568 bites=  52 inj=  0 bes= 769 rho=5.2 t=10800s wall=585.5s
+[7/10]  300 A slow s26 surv=1618 esc=  26 hid=1589 bites=  42 inj=  0 bes=1192 rho=5.1 t=10800s wall=577.8s
+[8/10]  300 A slow s27 surv=1611 esc=  34 hid=1577 bites=  49 inj=  0 bes=1426 rho=5.2 t=10800s wall=593.2s
+[9/10]  300 A slow s28 surv=1598 esc=  26 hid=1571 bites=  62 inj=  0 bes=1076 rho=5.0 t=10800s wall=456.0s
+[10/10]  300 A slow s29 surv=1606 esc=  32 hid=1572 bites=  54 inj=  0 bes=1110 rho=5.1 t=10800s wall=434.0s
+saved ../out/h300_A_slow_s20-29.json jobs 10 total 1577 s

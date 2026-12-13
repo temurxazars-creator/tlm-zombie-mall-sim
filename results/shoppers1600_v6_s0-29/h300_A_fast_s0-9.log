@@ -1,0 +1,12 @@
+cpu: INTEL(R) XEON(R) PLATINUM 8573C  nproc: 4
+[1/10]  300 A fast s1  surv=1548 esc= 112 hid=1435 bites= 112 inj=  0 bes=1167 rho=6.3 t=10800s wall=479.6s
+[2/10]  300 A fast s2  surv=1545 esc=  53 hid=1491 bites= 115 inj=  0 bes=1410 rho=6.4 t=10800s wall=492.1s
+[3/10]  300 A fast s0  surv=1541 esc=  77 hid=1464 bites= 119 inj=  1 bes=1390 rho=6.3 t=10800s wall=507.2s
+[4/10]  300 A fast s3  surv=1557 esc=  81 hid=1476 bites= 103 inj=  0 bes=1396 rho=6.5 t=10800s wall=522.7s
+[5/10]  300 A fast s4  surv=1557 esc= 136 hid=1421 bites= 103 inj=  0 bes=1388 rho=6.3 t=10800s wall=481.0s
+[6/10]  300 A fast s6  surv=1601 esc= 175 hid=1425 bites=  59 inj=  2 bes=1425 rho=7.0 t=10800s wall=486.4s
+[7/10]  300 A fast s5  surv=1582 esc=  12 hid=1569 bites=  78 inj=  0 bes=1459 rho=7.6 t=10800s wall=573.2s
+[8/10]  300 A fast s7  surv=1558 esc=  85 hid=1473 bites= 102 inj=  0 bes=1473 rho=6.3 t=10800s wall=543.1s
+[9/10]  300 A fast s8  surv=1532 esc=  75 hid=1457 bites= 128 inj=  0 bes=1454 rho=6.5 t=10800s wall=373.6s
+[10/10]  300 A fast s9  surv=1590 esc= 173 hid=1417 bites=  70 inj=  0 bes=1416 rho=6.6 t=10800s wall=347.9s
+saved ../out/h300_A_fast_s0-9.json jobs 10 total 1342 s

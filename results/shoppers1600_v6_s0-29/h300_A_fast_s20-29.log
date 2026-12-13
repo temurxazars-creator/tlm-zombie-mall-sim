@@ -1,0 +1,12 @@
+cpu: AMD EPYC 9V45 96-Core Processor  nproc: 4
+[1/10]  300 A fast s22 surv=1505 esc= 137 hid=1368 bites= 155 inj=  0 bes=1204 rho=6.8 t=10800s wall=375.0s
+[2/10]  300 A fast s20 surv=1545 esc= 111 hid=1434 bites= 115 inj=  0 bes=1229 rho=6.8 t=10800s wall=375.4s
+[3/10]  300 A fast s23 surv=1566 esc=  24 hid=1542 bites=  94 inj=  0 bes=1541 rho=6.3 t=10800s wall=439.2s
+[4/10]  300 A fast s21 surv=1585 esc=  23 hid=1560 bites=  75 inj=  0 bes=1559 rho=7.3 t=10800s wall=444.6s
+[5/10]  300 A fast s24 surv=1555 esc= 106 hid=1449 bites= 105 inj=  1 bes=1173 rho=6.5 t=10800s wall=383.2s
+[6/10]  300 A fast s25 surv=1568 esc=  68 hid=1500 bites=  92 inj=  0 bes=1341 rho=6.8 t=10800s wall=412.0s
+[7/10]  300 A fast s26 surv=1486 esc=  74 hid=1412 bites= 174 inj=  0 bes=1364 rho=6.4 t=10800s wall=370.8s
+[8/10]  300 A fast s27 surv=1577 esc=  82 hid=1495 bites=  83 inj=  0 bes=1491 rho=6.7 t=10800s wall=376.5s
+[9/10]  300 A fast s29 surv=1539 esc= 123 hid=1415 bites= 121 inj=  0 bes= 731 rho=6.3 t=10800s wall=241.6s
+[10/10]  300 A fast s28 surv=1514 esc=  78 hid=1436 bites= 146 inj=  0 bes=1310 rho=6.3 t=10800s wall=278.0s
+saved ../out/h300_A_fast_s20-29.json jobs 10 total 1037 s

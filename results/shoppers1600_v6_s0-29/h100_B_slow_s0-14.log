@@ -1,0 +1,17 @@
+cpu: AMD EPYC 9V74 80-Core Processor  nproc: 4
+[1/15]  100 B slow s1  surv=1115 esc=1092 hid=   1 bites= 440 inj=456 bes=   0 rho=8.3 t=10800s wall=334.0s
+[2/15]  100 B slow s3  surv=1060 esc=1008 hid=   1 bites= 412 inj=508 bes=   0 rho=8.4 t=10800s wall=388.8s
+[3/15]  100 B slow s0  surv=1094 esc=1047 hid=   1 bites= 269 inj=506 bes=   0 rho=8.4 t=10800s wall=389.8s
+[4/15]  100 B slow s2  surv=1002 esc= 972 hid=   1 bites= 548 inj=564 bes=   0 rho=8.2 t=10800s wall=397.1s
+[5/15]  100 B slow s4  surv=1107 esc=1059 hid=   1 bites= 378 inj=492 bes=   0 rho=8.3 t=10800s wall=361.3s
+[6/15]  100 B slow s7  surv=1095 esc=1054 hid=   1 bites= 315 inj=519 bes=   0 rho=8.2 t=10800s wall=343.2s
+[7/15]  100 B slow s5  surv=1065 esc= 997 hid=   1 bites= 377 inj=520 bes=   0 rho=8.6 t=10800s wall=359.8s
+[8/15]  100 B slow s6  surv=1074 esc=1044 hid=   1 bites= 516 inj=492 bes=   0 rho=8.1 t=10800s wall=365.5s
+[9/15]  100 B slow s9  surv=1145 esc=1127 hid=   1 bites= 487 inj=419 bes=   0 rho=7.9 t=10800s wall=304.6s
+[10/15]  100 B slow s8  surv=1050 esc=1008 hid=   1 bites= 431 inj=537 bes=   0 rho=8.2 t=10800s wall=377.0s
+[11/15]  100 B slow s10 surv=1100 esc=1045 hid=   1 bites= 283 inj=521 bes=   0 rho=8.1 t=10800s wall=369.3s
+[12/15]  100 B slow s11 surv=1092 esc=1040 hid=   1 bites= 334 inj=508 bes=   0 rho=8.3 t=10800s wall=379.6s
+[13/15]  100 B slow s12 surv=1092 esc=1010 hid=   1 bites= 274 inj=509 bes=   0 rho=8.2 t=10800s wall=281.9s
+[14/15]  100 B slow s13 surv=1099 esc=1058 hid=   1 bites= 391 inj=491 bes=   0 rho=8.3 t=10800s wall=305.2s
+[15/15]  100 B slow s14 surv=1060 esc=1031 hid=   1 bites= 490 inj=513 bes=   0 rho=8.2 t=10800s wall=284.7s
+saved ../out/h100_B_slow_s0-14.json jobs 15 total 1404 s

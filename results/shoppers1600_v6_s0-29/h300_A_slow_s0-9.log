@@ -1,0 +1,12 @@
+cpu: AMD EPYC 9V74 80-Core Processor  nproc: 4
+[1/10]  300 A slow s2  surv=1617 esc= 124 hid=1493 bites=  43 inj=  0 bes=1320 rho=5.1 t=10800s wall=473.4s
+[2/10]  300 A slow s1  surv=1591 esc=  33 hid=1545 bites=  69 inj=  0 bes=1205 rho=5.6 t=10800s wall=494.2s
+[3/10]  300 A slow s3  surv=1633 esc=  26 hid=1600 bites=  27 inj=  0 bes=1037 rho=5.1 t=10800s wall=517.7s
+[4/10]  300 A slow s0  surv=1603 esc=  19 hid=1584 bites=  57 inj=  0 bes= 928 rho=5.9 t=10800s wall=518.6s
+[5/10]  300 A slow s4  surv=1560 esc=  51 hid=1509 bites= 100 inj=  0 bes=1197 rho=5.7 t=10800s wall=508.5s
+[6/10]  300 A slow s5  surv=1632 esc=  39 hid=1593 bites=  28 inj=  0 bes=1273 rho=5.4 t=10800s wall=534.5s
+[7/10]  300 A slow s6  surv=1627 esc=  18 hid=1609 bites=  33 inj=  0 bes=1153 rho=4.8 t=10800s wall=528.4s
+[8/10]  300 A slow s7  surv=1625 esc=   9 hid=1616 bites=  35 inj=  0 bes=1173 rho=4.8 t=10800s wall=548.9s
+[9/10]  300 A slow s8  surv=1591 esc=  14 hid=1565 bites=  69 inj=  0 bes= 738 rho=5.0 t=10800s wall=387.6s
+[10/10]  300 A slow s9  surv=1635 esc=  38 hid=1584 bites=  25 inj=  0 bes=1116 rho=4.9 t=10800s wall=351.1s
+saved ../out/h300_A_slow_s0-9.json jobs 10 total 1381 s

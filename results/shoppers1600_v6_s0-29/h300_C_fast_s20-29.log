@@ -1,0 +1,12 @@
+cpu: Intel(R) Xeon(R) 6973P-C  nproc: 4
+[1/10]  300 C fast s20 surv=1110 esc= 332 hid= 778 bites= 550 inj=166 bes= 584 rho=9.1 t=10800s wall=342.4s
+[2/10]  300 C fast s21 surv=1128 esc= 293 hid= 835 bites= 532 inj=128 bes= 552 rho=9.8 t=10800s wall=354.1s
+[3/10]  300 C fast s22 surv=1088 esc= 230 hid= 858 bites= 572 inj=393 bes= 122 rho=12.1 t=10800s wall=455.7s
+[4/10]  300 C fast s23 surv=1058 esc= 236 hid= 822 bites= 602 inj=372 bes= 370 rho=9.9 t=10800s wall=469.2s
+[5/10]  300 C fast s24 surv=1066 esc= 234 hid= 832 bites= 594 inj=213 bes= 442 rho=10.7 t=10800s wall=369.0s
+[6/10]  300 C fast s26 surv=1090 esc= 279 hid= 810 bites= 570 inj=205 bes= 453 rho=11.0 t=10800s wall=342.8s
+[7/10]  300 C fast s27 surv=1071 esc= 246 hid= 825 bites= 589 inj= 74 bes= 792 rho=8.3 t=10800s wall=366.2s
+[8/10]  300 C fast s25 surv=1071 esc= 249 hid= 820 bites= 566 inj=453 bes= 308 rho=10.9 t=10800s wall=484.0s
+[9/10]  300 C fast s28 surv=1137 esc= 328 hid= 809 bites= 523 inj=238 bes= 375 rho=10.1 t=10800s wall=297.5s
+[10/10]  300 C fast s29 surv=1079 esc= 253 hid= 825 bites= 581 inj=294 bes= 665 rho=11.7 t=10800s wall=335.8s
+saved ../out/h300_C_fast_s20-29.json jobs 10 total 1135 s

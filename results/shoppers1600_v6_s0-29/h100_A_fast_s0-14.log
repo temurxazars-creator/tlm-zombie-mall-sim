@@ -1,0 +1,17 @@
+cpu: AMD EPYC 7763 64-Core Processor  nproc: 4
+[1/15]  100 A fast s2  surv=1587 esc= 165 hid=1422 bites=  73 inj=  0 bes= 878 rho=5.4 t=10800s wall=421.6s
+[2/15]  100 A fast s0  surv=1590 esc= 153 hid=1437 bites=  70 inj=  0 bes= 582 rho=5.6 t=10800s wall=433.9s
+[3/15]  100 A fast s1  surv=1596 esc=  98 hid=1497 bites=  64 inj=  0 bes= 792 rho=5.4 t=10800s wall=447.9s
+[4/15]  100 A fast s3  surv=1598 esc= 101 hid=1497 bites=  62 inj=  0 bes= 912 rho=5.7 t=10800s wall=455.6s
+[5/15]  100 A fast s4  surv=1594 esc=  94 hid=1500 bites=  66 inj=  0 bes= 927 rho=5.4 t=10800s wall=438.2s
+[6/15]  100 A fast s5  surv=1590 esc= 156 hid=1434 bites=  70 inj=  0 bes= 413 rho=5.6 t=10800s wall=438.6s
+[7/15]  100 A fast s6  surv=1580 esc=  54 hid=1526 bites=  80 inj=  0 bes= 577 rho=5.4 t=10800s wall=446.4s
+[8/15]  100 A fast s7  surv=1545 esc=  82 hid=1463 bites= 115 inj=  0 bes=1343 rho=5.9 t=10800s wall=482.6s
+[9/15]  100 A fast s8  surv=1608 esc= 152 hid=1456 bites=  52 inj=  0 bes=1169 rho=5.9 t=10800s wall=427.3s
+[10/15]  100 A fast s9  surv=1596 esc= 139 hid=1457 bites=  64 inj=  0 bes= 555 rho=5.3 t=10800s wall=423.7s
+[11/15]  100 A fast s10 surv=1562 esc= 173 hid=1389 bites=  98 inj=  0 bes= 711 rho=5.5 t=10800s wall=408.9s
+[12/15]  100 A fast s11 surv=1589 esc= 160 hid=1428 bites=  71 inj=  0 bes=1165 rho=5.8 t=10800s wall=448.1s
+[13/15]  100 A fast s13 surv=1563 esc= 275 hid=1288 bites=  97 inj=  0 bes= 314 rho=5.9 t=10800s wall=344.7s
+[14/15]  100 A fast s14 surv=1554 esc= 170 hid=1384 bites= 106 inj=  0 bes= 939 rho=5.9 t=10800s wall=340.7s
+[15/15]  100 A fast s12 surv=1593 esc= 214 hid=1379 bites=  67 inj=  0 bes=1125 rho=6.1 t=10800s wall=379.3s
+saved ../out/h100_A_fast_s0-14.json jobs 15 total 1668 s

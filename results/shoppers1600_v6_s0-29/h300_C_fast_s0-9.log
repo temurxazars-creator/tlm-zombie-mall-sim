@@ -1,0 +1,12 @@
+cpu: AMD EPYC 7763 64-Core Processor  nproc: 4
+[1/10]  300 C fast s0  surv=1278 esc= 495 hid= 783 bites= 382 inj=191 bes= 608 rho=10.2 t=10800s wall=421.9s
+[2/10]  300 C fast s1  surv=1186 esc= 347 hid= 838 bites= 474 inj=161 bes= 511 rho=10.8 t=10800s wall=459.5s
+[3/10]  300 C fast s3  surv=1124 esc= 370 hid= 753 bites= 536 inj=200 bes= 703 rho=9.7 t=10800s wall=461.7s
+[4/10]  300 C fast s2  surv=1122 esc= 273 hid= 849 bites= 538 inj=343 bes= 347 rho=11.3 t=10800s wall=620.1s
+[5/10]  300 C fast s4  surv=1273 esc= 443 hid= 829 bites= 387 inj= 30 bes= 661 rho=7.8 t=10800s wall=286.4s
+[6/10]  300 C fast s5  surv=1120 esc= 267 hid= 852 bites= 540 inj=161 bes= 703 rho=11.1 t=10800s wall=448.8s
+[7/10]  300 C fast s7  surv=1196 esc= 385 hid= 811 bites= 464 inj=  6 bes= 759 rho=6.3 t=10800s wall=303.9s
+[8/10]  300 C fast s6  surv=1123 esc= 333 hid= 790 bites= 537 inj=368 bes= 248 rho=10.1 t=10800s wall=542.8s
+[9/10]  300 C fast s8  surv=1088 esc= 273 hid= 815 bites= 572 inj=127 bes= 813 rho=8.4 t=10800s wall=366.6s
+[10/10]  300 C fast s9  surv=1100 esc= 301 hid= 798 bites= 560 inj=189 bes= 656 rho=9.1 t=10800s wall=319.7s
+saved ../out/h300_C_fast_s0-9.json jobs 10 total 1229 s
