@@ -1,0 +1,12 @@
+cpu: AMD EPYC 9V74 80-Core Processor  nproc: 4
+[1/10] 1000 C fast s20 surv= 724 esc= 485 hid= 239 bites= 136 inj=  0 bes= 239 rho=8.3 t=10800s wall=286.7s
+[2/10] 1000 C fast s21 surv= 747 esc= 459 hid= 288 bites= 113 inj=  0 bes= 288 rho=8.8 t=10800s wall=314.6s
+[3/10] 1000 C fast s22 surv= 768 esc= 487 hid= 281 bites=  92 inj=  3 bes= 281 rho=8.6 t=10800s wall=344.5s
+[4/10] 1000 C fast s23 surv= 747 esc= 447 hid= 300 bites= 113 inj=  3 bes= 300 rho=8.9 t=10800s wall=490.1s
+[5/10] 1000 C fast s25 surv= 714 esc= 453 hid= 261 bites= 146 inj=  1 bes= 226 rho=8.5 t=10800s wall=214.6s
+[6/10] 1000 C fast s24 surv= 745 esc= 447 hid= 298 bites= 115 inj=  3 bes= 275 rho=10.1 t=10800s wall=385.9s
+[7/10] 1000 C fast s27 surv= 751 esc= 482 hid= 269 bites= 109 inj=  0 bes= 260 rho=8.1 t=10800s wall=192.9s
+[8/10] 1000 C fast s26 surv= 759 esc= 493 hid= 266 bites= 101 inj=  2 bes= 258 rho=9.4 t=10800s wall=365.7s
+[9/10] 1000 C fast s28 surv= 747 esc= 477 hid= 270 bites= 113 inj=  1 bes= 270 rho=8.2 t=10800s wall=230.7s
+[10/10] 1000 C fast s29 surv= 730 esc= 452 hid= 278 bites= 130 inj=  1 bes= 276 rho=8.2 t=10800s wall=147.3s
+saved ../out/h1000_C_fast_s20-29.json jobs 10 total 821 s

@@ -1,0 +1,17 @@
+cpu: AMD EPYC 9V74 80-Core Processor  nproc: 4
+[1/15]  300 C slow s16 surv= 833 esc= 484 hid= 345 bites=  27 inj=  0 bes= 169 rho=5.5 t=10800s wall=129.7s
+[2/15]  300 C slow s17 surv= 811 esc= 479 hid= 329 bites=  49 inj=  0 bes= 265 rho=6.0 t=10800s wall=135.9s
+[3/15]  300 C slow s18 surv= 847 esc= 481 hid= 357 bites=  13 inj=  0 bes= 220 rho=5.7 t=10800s wall=144.3s
+[4/15]  300 C slow s15 surv= 848 esc= 474 hid= 373 bites=  12 inj=  0 bes= 243 rho=5.5 t=10800s wall=167.0s
+[5/15]  300 C slow s21 surv= 844 esc= 522 hid= 320 bites=  16 inj=  0 bes= 274 rho=5.2 t=10800s wall=113.9s
+[6/15]  300 C slow s19 surv= 806 esc= 434 hid= 361 bites=  54 inj=  8 bes= 219 rho=6.4 t=10800s wall=138.1s
+[7/15]  300 C slow s20 surv= 848 esc= 497 hid= 344 bites=  12 inj=  0 bes= 186 rho=5.7 t=10800s wall=134.8s
+[8/15]  300 C slow s22 surv= 849 esc= 498 hid= 347 bites=  11 inj=  0 bes= 257 rho=5.2 t=10800s wall=131.4s
+[9/15]  300 C slow s25 surv= 843 esc= 505 hid= 333 bites=  17 inj=  0 bes= 155 rho=5.3 t=10800s wall=123.4s
+[10/15]  300 C slow s23 surv= 850 esc= 498 hid= 348 bites=  10 inj=  0 bes= 285 rho=5.4 t=10800s wall=136.1s
+[11/15]  300 C slow s26 surv= 794 esc= 436 hid= 353 bites=  66 inj= 10 bes= 295 rho=7.1 t=10800s wall=105.4s
+[12/15]  300 C slow s24 surv= 849 esc= 489 hid= 353 bites=  11 inj=  0 bes= 286 rho=5.6 t=10800s wall=153.6s
+[13/15]  300 C slow s28 surv= 834 esc= 519 hid= 312 bites=  26 inj=  0 bes= 167 rho=5.8 t=10800s wall=87.1s
+[14/15]  300 C slow s27 surv= 778 esc= 354 hid= 414 bites=  82 inj=  0 bes=  87 rho=6.4 t=10800s wall=97.2s
+[15/15]  300 C slow s29 surv= 840 esc= 499 hid= 339 bites=  20 inj=  0 bes= 184 rho=5.5 t=10800s wall=102.1s
+saved ../out/h300_C_slow_s15-29.json jobs 15 total 507 s
