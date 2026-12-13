@@ -1,0 +1,17 @@
+cpu: Intel(R) Xeon(R) 6975P-C  nproc: 4
+[1/15]  300 B slow s18 surv= 418 esc= 416 hid=   0 bites=  42 inj=  0 bes=   0 rho=5.7 t=10800s wall=82.3s
+[2/15]  300 B slow s15 surv= 451 esc= 444 hid=   0 bites=   9 inj=  0 bes=   0 rho=5.4 t=10800s wall=87.1s
+[3/15]  300 B slow s17 surv= 453 esc= 448 hid=   0 bites=   7 inj=  0 bes=   0 rho=5.5 t=10800s wall=96.5s
+[4/15]  300 B slow s16 surv= 380 esc= 369 hid=   0 bites=  80 inj=  0 bes=   0 rho=5.7 t=10800s wall=115.9s
+[5/15]  300 B slow s19 surv= 395 esc= 392 hid=   0 bites=  65 inj=  0 bes=   0 rho=5.8 t=10800s wall=69.6s
+[6/15]  300 B slow s20 surv= 405 esc= 396 hid=   0 bites=  55 inj=  0 bes=   0 rho=5.6 t=10800s wall=95.7s
+[7/15]  300 B slow s21 surv= 405 esc= 400 hid=   0 bites=  55 inj=  0 bes=   0 rho=5.6 t=10800s wall=88.7s
+[8/15]  300 B slow s22 surv= 375 esc= 368 hid=   1 bites=  85 inj=  0 bes=   0 rho=5.8 t=10800s wall=104.2s
+[9/15]  300 B slow s23 surv= 335 esc= 330 hid=   1 bites= 125 inj=  0 bes=   0 rho=5.8 t=10800s wall=104.2s
+[10/15]  300 B slow s25 surv= 446 esc= 440 hid=   0 bites=  14 inj=  0 bes=   0 rho=5.3 t=10800s wall=81.8s
+[11/15]  300 B slow s24 surv= 452 esc= 442 hid=   1 bites=   8 inj=  0 bes=   0 rho=5.6 t=10800s wall=86.2s
+[12/15]  300 B slow s26 surv= 446 esc= 435 hid=   1 bites=  14 inj=  0 bes=   0 rho=5.5 t=10800s wall=81.5s
+[13/15]  300 B slow s29 surv= 383 esc= 381 hid=   0 bites=  77 inj=  0 bes=   0 rho=6.1 t=10800s wall=72.1s
+[14/15]  300 B slow s28 surv= 435 esc= 418 hid=   1 bites=  25 inj=  0 bes=   0 rho=5.8 t=10800s wall=75.9s
+[15/15]  300 B slow s27 surv= 450 esc= 437 hid=   1 bites=  10 inj=  0 bes=   0 rho=5.7 t=10800s wall=97.1s
+saved ../out/h300_B_slow_s15-29.json jobs 15 total 354 s
