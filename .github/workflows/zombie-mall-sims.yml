@@ -1,0 +1,112 @@
+name: zombie-mall-sims
+
+on:
+  push:
+    branches: [main]
+    paths: ['run/request.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sims
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      tag: ${{ steps.plan.outputs.tag }}
+      act: ${{ steps.plan.outputs.act }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build the mall layout once
+        run: |
+          python tools/outline_from_json.py
+          (cd engine && python -c "from livingmodel.zm_mall import Mall; Mall()")
+          python tools/layout_hashes.py | tee layout_hashes.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: layout
+          path: |
+            data/mall/outline_m.npy
+            data/mall/layout_v1.npz
+            layout_hashes.txt
+      - id: plan
+        run: python tools/plan.py >> "$GITHUB_OUTPUT"
+
+  sim:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: layout
+          path: .
+      - name: Run ${{ matrix.name }}
+        working-directory: engine
+        run: |
+          mkdir -p ../out
+          { echo "cpu: $(lscpu | grep 'Model name' | sed 's/.*: *//')  nproc: $(nproc)"; } | tee ../out/${{ matrix.name }}.log
+          python -I scenes/zm_batch.py --act ${{ needs.prepare.outputs.act }} --horde ${{ matrix.horde }} \
+            --worlds ${{ matrix.world }} --zombies ${{ matrix.zombie }} --seeds ${{ matrix.seeds }} \
+            --procs $(nproc) --out ../out/${{ matrix.name }}.json 2>&1 | tee -a ../out/${{ matrix.name }}.log
+          test -f ../out/${{ matrix.name }}.json
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: res-${{ matrix.name }}
+          path: out/
+
+  collect:
+    needs: [prepare, sim]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: res-*
+          path: results/${{ needs.prepare.outputs.tag }}
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: layout
+          path: tmp_layout
+      - name: Merge and summarise
+        env:
+          EXPECTED: ${{ needs.prepare.outputs.matrix }}
+        run: |
+          cp tmp_layout/layout_hashes.txt results/${{ needs.prepare.outputs.tag }}/
+          python tools/collect.py results/${{ needs.prepare.outputs.tag }} "$EXPECTED"
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          git commit -m "results: ${{ needs.prepare.outputs.tag }} (run ${{ github.run_id }})" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

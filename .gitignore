@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/mall/*.npy
+data/mall/*.npz
+out/
