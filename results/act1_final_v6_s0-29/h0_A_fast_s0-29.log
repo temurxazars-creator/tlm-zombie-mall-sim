@@ -1,0 +1,32 @@
+cpu: INTEL(R) XEON(R) PLATINUM 8573C  nproc: 4
+[1/30]    0 A fast s0  surv= 857 esc=  54 hid= 542 bites=   3 inj=  0 bes=   0 rho=2.9 t=10800s wall=163.8s
+[2/30]    0 A fast s3  surv= 852 esc=  86 hid= 627 bites=   8 inj=  0 bes=   0 rho=3.7 t=10800s wall=163.8s
+[3/30]    0 A fast s1  surv= 854 esc=  83 hid= 629 bites=   6 inj=  0 bes=   0 rho=3.6 t=10800s wall=172.4s
+[4/30]    0 A fast s2  surv= 857 esc=  33 hid= 804 bites=   3 inj=  0 bes=   0 rho=3.8 t=10800s wall=175.8s
+[5/30]    0 A fast s4  surv= 858 esc=  38 hid= 508 bites=   2 inj=  0 bes=  44 rho=3.0 t=10800s wall=148.0s
+[6/30]    0 A fast s5  surv= 859 esc=  40 hid= 575 bites=   1 inj=  0 bes=   0 rho=3.1 t=10800s wall=150.0s
+[7/30]    0 A fast s6  surv= 856 esc=  21 hid= 637 bites=   4 inj=  0 bes=   0 rho=3.2 t=10800s wall=153.3s
+[8/30]    0 A fast s7  surv= 858 esc=  27 hid= 565 bites=   2 inj=  0 bes=   0 rho=3.5 t=10800s wall=165.5s
+[9/30]    0 A fast s8  surv= 852 esc=  43 hid= 686 bites=   8 inj=  0 bes=   0 rho=4.9 t=10800s wall=152.0s
+[10/30]    0 A fast s9  surv= 859 esc=  32 hid= 559 bites=   1 inj=  0 bes=  56 rho=3.1 t=10800s wall=154.0s
+[11/30]    0 A fast s10 surv= 860 esc=  60 hid= 418 bites=   0 inj=  0 bes=   0 rho=3.0 t=10800s wall=156.0s
+[12/30]    0 A fast s11 surv= 859 esc=  62 hid= 551 bites=   1 inj=  0 bes=   0 rho=3.4 t=10800s wall=144.3s
+[13/30]    0 A fast s12 surv= 858 esc=  73 hid= 527 bites=   2 inj=  0 bes=   0 rho=2.9 t=10800s wall=145.4s
+[14/30]    0 A fast s13 surv= 853 esc=  53 hid= 508 bites=   7 inj=  0 bes=   0 rho=4.4 t=10800s wall=145.1s
+[15/30]    0 A fast s15 surv= 859 esc=  33 hid= 525 bites=   1 inj=  0 bes=   0 rho=3.5 t=10800s wall=149.4s
+[16/30]    0 A fast s14 surv= 855 esc=  41 hid= 630 bites=   5 inj=  0 bes=   0 rho=3.6 t=10800s wall=164.0s
+[17/30]    0 A fast s17 surv= 859 esc=  34 hid= 622 bites=   1 inj=  0 bes=  48 rho=3.4 t=10800s wall=151.4s
+[18/30]    0 A fast s16 surv= 854 esc=  70 hid= 783 bites=   6 inj=  0 bes=   0 rho=3.6 t=10800s wall=159.6s
+[19/30]    0 A fast s18 surv= 858 esc=  33 hid= 624 bites=   2 inj=  0 bes=   0 rho=3.2 t=10800s wall=153.2s
+[20/30]    0 A fast s19 surv= 858 esc=  43 hid= 583 bites=   2 inj=  0 bes=   0 rho=3.4 t=10800s wall=155.7s
+[21/30]    0 A fast s20 surv= 858 esc=  41 hid= 526 bites=   2 inj=  0 bes=   0 rho=2.9 t=10800s wall=144.8s
+[22/30]    0 A fast s21 surv= 859 esc=  68 hid= 465 bites=   1 inj=  0 bes=   0 rho=3.3 t=10800s wall=157.8s
+[23/30]    0 A fast s22 surv= 859 esc=  56 hid= 521 bites=   1 inj=  0 bes=   0 rho=2.9 t=10800s wall=149.9s
+[24/30]    0 A fast s23 surv= 859 esc=  39 hid= 530 bites=   1 inj=  0 bes=   0 rho=3.0 t=10800s wall=150.6s
+[25/30]    0 A fast s24 surv= 859 esc=  42 hid= 358 bites=   1 inj=  0 bes=   0 rho=3.1 t=10800s wall=149.9s
+[26/30]    0 A fast s25 surv= 857 esc=  34 hid= 425 bites=   3 inj=  0 bes=   0 rho=4.0 t=10800s wall=148.1s
+[27/30]    0 A fast s27 surv= 855 esc=  43 hid= 586 bites=   5 inj=  0 bes=   0 rho=3.2 t=10800s wall=146.6s
+[28/30]    0 A fast s26 surv= 857 esc=  27 hid= 683 bites=   3 inj=  0 bes=   0 rho=3.6 t=10800s wall=164.8s
+[29/30]    0 A fast s28 surv= 859 esc=  40 hid= 553 bites=   1 inj=  0 bes=  45 rho=3.3 t=10800s wall=110.2s
+[30/30]    0 A fast s29 surv= 856 esc=  36 hid= 528 bites=   4 inj=  0 bes=   0 rho=3.0 t=10800s wall=104.0s
+saved ../out/h0_A_fast_s0-29.json jobs 30 total 1180 s
