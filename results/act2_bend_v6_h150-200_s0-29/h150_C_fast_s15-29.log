@@ -1,0 +1,17 @@
+cpu: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz  nproc: 4
+[1/15]  150 C fast s15 surv= 788 esc= 351 hid= 437 bites=  72 inj=  0 bes= 256 rho=6.3 t=10800s wall=123.5s
+[2/15]  150 C fast s18 surv= 715 esc= 268 hid= 447 bites= 145 inj=  0 bes= 378 rho=6.3 t=10800s wall=151.9s
+[3/15]  150 C fast s17 surv= 655 esc= 215 hid= 440 bites= 205 inj= 40 bes= 346 rho=8.1 t=10800s wall=179.5s
+[4/15]  150 C fast s16 surv= 689 esc= 231 hid= 458 bites= 171 inj= 55 bes= 458 rho=7.6 t=10800s wall=188.1s
+[5/15]  150 C fast s19 surv= 726 esc= 257 hid= 469 bites= 134 inj=  0 bes= 250 rho=6.3 t=10800s wall=139.3s
+[6/15]  150 C fast s20 surv= 707 esc= 316 hid= 391 bites= 153 inj=  1 bes= 260 rho=6.1 t=10800s wall=122.7s
+[7/15]  150 C fast s21 surv= 695 esc= 256 hid= 439 bites= 165 inj=  0 bes= 439 rho=6.2 t=10800s wall=140.3s
+[8/15]  150 C fast s22 surv= 667 esc= 239 hid= 428 bites= 193 inj= 51 bes= 330 rho=7.4 t=10800s wall=156.6s
+[9/15]  150 C fast s23 surv= 701 esc= 225 hid= 476 bites= 159 inj= 57 bes= 476 rho=9.2 t=10800s wall=188.2s
+[10/15]  150 C fast s26 surv= 738 esc= 285 hid= 451 bites= 122 inj=  0 bes= 271 rho=6.8 t=10800s wall=117.7s
+[11/15]  150 C fast s25 surv= 604 esc= 167 hid= 436 bites= 256 inj= 48 bes= 436 rho=8.1 t=10800s wall=171.0s
+[12/15]  150 C fast s24 surv= 667 esc= 190 hid= 477 bites= 193 inj= 98 bes= 300 rho=8.9 t=10800s wall=222.3s
+[13/15]  150 C fast s27 surv= 695 esc= 240 hid= 455 bites= 165 inj= 15 bes= 455 rho=7.6 t=10800s wall=100.5s
+[14/15]  150 C fast s28 surv= 719 esc= 306 hid= 413 bites= 141 inj= 40 bes= 274 rho=7.9 t=10800s wall=121.2s
+[15/15]  150 C fast s29 surv= 711 esc= 279 hid= 432 bites= 149 inj=  3 bes= 378 rho=6.1 t=10800s wall=106.7s
+saved ../out/h150_C_fast_s15-29.json jobs 15 total 599 s

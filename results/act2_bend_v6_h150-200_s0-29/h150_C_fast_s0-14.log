@@ -1,0 +1,17 @@
+cpu: Intel(R) Xeon(R) 6975P-C  nproc: 4
+[1/15]  150 C fast s3  surv= 695 esc= 255 hid= 440 bites= 165 inj=  0 bes= 327 rho=6.2 t=10800s wall=100.5s
+[2/15]  150 C fast s1  surv= 761 esc= 329 hid= 432 bites=  99 inj=  1 bes= 312 rho=6.1 t=10800s wall=101.2s
+[3/15]  150 C fast s0  surv= 755 esc= 325 hid= 429 bites= 105 inj=  6 bes= 388 rho=6.3 t=10800s wall=104.4s
+[4/15]  150 C fast s2  surv= 817 esc= 400 hid= 417 bites=  43 inj=  0 bes= 370 rho=6.2 t=10800s wall=110.3s
+[5/15]  150 C fast s4  surv= 796 esc= 373 hid= 423 bites=  64 inj=  0 bes= 400 rho=6.2 t=10800s wall=93.8s
+[6/15]  150 C fast s5  surv= 787 esc= 337 hid= 450 bites=  73 inj=  0 bes= 362 rho=6.3 t=10800s wall=102.6s
+[7/15]  150 C fast s7  surv= 720 esc= 277 hid= 443 bites= 140 inj=  0 bes= 412 rho=6.0 t=10800s wall=101.5s
+[8/15]  150 C fast s6  surv= 728 esc= 267 hid= 461 bites= 132 inj=  7 bes= 461 rho=6.4 t=10800s wall=125.7s
+[9/15]  150 C fast s10 surv= 674 esc= 281 hid= 393 bites= 186 inj=  0 bes= 253 rho=6.2 t=10800s wall=88.7s
+[10/15]  150 C fast s9  surv= 792 esc= 368 hid= 424 bites=  68 inj=  0 bes= 351 rho=6.4 t=10800s wall=108.6s
+[11/15]  150 C fast s11 surv= 715 esc= 296 hid= 418 bites= 145 inj=  0 bes= 321 rho=5.9 t=10800s wall=89.8s
+[12/15]  150 C fast s8  surv= 716 esc= 288 hid= 428 bites= 144 inj= 60 bes= 297 rho=8.0 t=10800s wall=126.0s
+[13/15]  150 C fast s12 surv= 701 esc= 265 hid= 436 bites= 159 inj=  0 bes= 244 rho=6.1 t=10800s wall=61.9s
+[14/15]  150 C fast s13 surv= 778 esc= 349 hid= 427 bites=  82 inj=  0 bes= 335 rho=5.8 t=10800s wall=72.9s
+[15/15]  150 C fast s14 surv= 590 esc= 158 hid= 431 bites= 270 inj=131 bes= 119 rho=9.8 t=10800s wall=124.7s
+saved ../out/h150_C_fast_s0-14.json jobs 15 total 446 s
