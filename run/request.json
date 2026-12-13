@@ -1,1 +1,1 @@
-{"tag": "act2_bend_v6_h150-200_s0-29", "act": 2, "hordes": [150, 200], "worlds": ["A", "B", "C"], "zombies": ["fast"], "seeds": "0-29", "chunks": {"150": 2, "200": 2}}
+{"tag": "grille_delay0_v6_s0-29", "act": 2, "hordes": [300, 1000], "worlds": ["A", "C"], "zombies": ["slow", "fast"], "seeds": "0-29", "chunks": {"300": 2, "1000": 3}, "set": "GRILLE_ALERT_DELAY=0.0"}
