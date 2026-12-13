@@ -1,1 +1,1 @@
-{"tag": "shoppers400_v6_s0-29", "act": 2, "hordes": [100, 300], "worlds": ["A", "B", "C"], "zombies": ["slow", "fast"], "seeds": "0-29", "chunks": {"300": 2}, "set": "N_SHOPPERS=400"}
+{"tag": "shoppers1600_v6_s0-29", "act": 2, "hordes": [100, 300], "worlds": ["A", "B", "C"], "zombies": ["slow", "fast"], "seeds": "0-29", "chunks": {"100": 2, "300": 3}, "set": "N_SHOPPERS=1600"}
